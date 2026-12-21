@@ -1,0 +1,29 @@
+{
+  "repository": "https://github.com/Hungcb123/CT250H_NienLuanChuyenNganh",
+  "commit": "4ef6118b041a36c27e56f94861d49b57e2d038d2",
+  "feature_schema_sha256": "c3a6ff1407db6c6ccbccfee45d62f0f240d5df7d03bf520ec71ffd87fe1516a4",
+  "feature_pipeline": "ml/build_vnindex_super_dataset.py",
+  "feature_pipeline_sha256": "fe8e309d5f53de49d065b663e36da37c68777c5486027f0bac3bef980d1e5948",
+  "evaluation_status": "EXACT_EXPORTED_GRAPHS_NOT_REVALIDATED_OUT_OF_SAMPLE",
+  "notes": "The historical champion F1 scores do not establish the accuracy of these exported graphs.",
+  "artifacts": {
+    "20": {
+      "path": "ml/artifacts/vnindex_ultra_v3_onnx_20261108_deploy/model.onnx",
+      "sha256": "b2789e006f3af880974c0b1de0acf0ab708a6e92b54937e9af8853e111d6c305",
+      "contract_path": "ml/artifacts/vnindex_ultra_v3_onnx_20261108_deploy/contract.json",
+      "contract_sha256": "d4fcb3c6d4d967db510863de3103e1a9916876dc741a77d39b6f604f010447b1"
+    },
+    "60": {
+      "path": "ml/artifacts/vnindex_t60_t120_onnx_20261111_deploy/model_t60.onnx",
+      "sha256": "13f8e6656e081bf6505e38316e49ed9e6caafb65a453a931851489779272ad87",
+      "contract_path": "ml/artifacts/vnindex_t60_t120_onnx_20261111_deploy/contract_t60.json",
+      "contract_sha256": "716b9f9b475fb7b11ba4b4f9a1ae5ac329eab0e52f7c7f6d2c1c664493bb4b04"
+    },
+    "120": {
+      "path": "ml/artifacts/vnindex_t60_t120_onnx_20261111_deploy/model_t120.onnx",
+      "sha256": "af87dff1a6f5417eb6204722476d3834aa7b8f9be9e326a57b78dc10769c5805",
+      "contract_path": "ml/artifacts/vnindex_t60_t120_onnx_20261111_deploy/contract_t120.json",
+      "contract_sha256": "6d4eb982f47f067da34e66c2be2d0670b2b69fc7fd5417a3db5408bb6153c647"
+    }
+  }
+}

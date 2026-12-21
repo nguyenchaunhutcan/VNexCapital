@@ -1,0 +1,11 @@
+# Use after exporting completed-session 267-feature rows; see docs below.
+# docker compose -f docker-compose.yml -f ops/docker-compose.vnindex-ultra.yml ...
+services:
+  backend:
+    image: equifolio-backend:vnindex-ultra-267-20261112
+    environment:
+      ML_STOCK_MODEL: shock-onnx
+      REGIME_ULTRA_ENABLED: "true"
+      REGIME_ULTRA_FEATURE_DIRECTORY: file:/app/vnindex-ultra-features/
+    volumes:
+      - ${VNINDEX_ULTRA_FEATURE_HOST_DIR:?Set VNINDEX_ULTRA_FEATURE_HOST_DIR to the exported session directory}:/app/vnindex-ultra-features:ro

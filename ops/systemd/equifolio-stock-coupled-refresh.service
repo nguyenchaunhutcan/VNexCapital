@@ -1,0 +1,13 @@
+[Unit]
+Description=Publish independent 61-feature stock research observations
+After=docker.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=caotuonghungfb
+SupplementaryGroups=docker
+WorkingDirectory=/home/caotuonghungfb/CT250H_NienLuanChuyenNganh
+ExecStart=/usr/bin/docker run --rm --name equifolio-stock-coupled-refresh --user 1001:1002 --memory 1536m --cpus 1 -v /home/caotuonghungfb/CT250H_NienLuanChuyenNganh/ml/data/live/vnindex-ultra-refresh:/data/cache -v /home/caotuonghungfb/CT250H_NienLuanChuyenNganh/ml/data/live/vnindex-ultra-features:/data/ultra:ro -v /home/caotuonghungfb/CT250H_NienLuanChuyenNganh/ml/data/live/stock-coupled-features:/data/stocks equifolio-stock-coupled-data:20261113 --cache /data/cache --ultra-features /data/ultra --output /data/stocks
+TimeoutStartSec=10min
+Nice=10

@@ -1,0 +1,12 @@
+[Unit]
+Description=Refresh all listed stock prices every fifteen minutes
+
+[Timer]
+OnCalendar=*-*-* *:00/15:00 Asia/Ho_Chi_Minh
+OnBootSec=2min
+Persistent=true
+AccuracySec=1s
+Unit=equifolio-all-stock-prices.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,16 @@
+[Unit]
+Description=Refresh original VNINDEX 267-feature inputs from completed market sources
+After=docker.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=caotuonghungfb
+SupplementaryGroups=docker
+WorkingDirectory=/home/caotuonghungfb/CT250H_NienLuanChuyenNganh
+ExecStart=/usr/bin/docker run --rm --name equifolio-vnindex-ultra-refresh --user 1001:1002 --memory 1536m --cpus 1 -v /home/caotuonghungfb/CT250H_NienLuanChuyenNganh/ml/data/live/vnindex-ultra-refresh:/data/cache -v /home/caotuonghungfb/CT250H_NienLuanChuyenNganh/ml/data/live/vnindex-ultra-features:/data/features equifolio-vnindex-ultra-data:20261112 --cache /data/cache --features /data/features
+TimeoutStartSec=25min
+Nice=10
+
+[Install]
+WantedBy=multi-user.target

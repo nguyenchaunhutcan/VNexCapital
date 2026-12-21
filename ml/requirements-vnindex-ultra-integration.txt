@@ -1,0 +1,6 @@
+# Offline feature export and Python/Java inference verification only.
+# Production inference uses ONNX Runtime Java from backend/pom.xml.
+numpy==1.26.4
+onnxruntime==1.17.1
+pandas==2.2.3
+pyarrow==19.0.1

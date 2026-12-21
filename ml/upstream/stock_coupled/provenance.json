@@ -1,0 +1,9 @@
+{
+  "source_commit": "8ec5d31f5a990d4ad7c2dadedcc7d656261fe291",
+  "sha256": {
+    "train_stock_alpha_and_backtest.py": "58dc01547754f5ac171261542182b327b90d05279307adf77514ae2829edd8da",
+    "build_vnindex_high_conviction_filter.py": "bef1517601329f739319c58148e966f1c70395f5ff0b08e81403d28a34bc2198",
+    "export_coupled_stock_onnx.py": "f35518b98f180afb1818ba58f8311f1bbbae9b0f3764a6b917a24db12f463f1f",
+    "build_individual_stock_alpha_panel.py": "c2970ee4cc721f33ca364bb1076e94328cefd00cbf384c1f5ddeb3eb7916ab53"
+  }
+}

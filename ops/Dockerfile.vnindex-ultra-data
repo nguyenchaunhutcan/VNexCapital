@@ -1,0 +1,9 @@
+FROM python:3.11-slim
+WORKDIR /app
+COPY ml/requirements-vnindex-ultra-refresh.txt /app/requirements.txt
+RUN pip install --no-cache-dir -r /app/requirements.txt
+COPY ml/refresh_vnindex_ultra.py ml/export_vnindex_ultra_features.py /app/ml/
+COPY ml/upstream/vnindex_ultra/ /app/ml/upstream/vnindex_ultra/
+COPY backend/src/main/resources/models/vnindex-ultra/t20.json /app/backend/src/main/resources/models/vnindex-ultra/t20.json
+ENV PYTHONUNBUFFERED=1
+ENTRYPOINT ["python", "-u", "/app/ml/refresh_vnindex_ultra.py"]

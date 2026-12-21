@@ -1,0 +1,5 @@
+FROM equifolio-vnindex-ultra-data:20261112
+RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 && rm -rf /var/lib/apt/lists/*
+RUN pip install --no-cache-dir lightgbm==4.6.0 scipy==1.15.3 scikit-learn==1.6.1
+ENV OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+ENTRYPOINT ["python", "-u", "/repo/ml/audit_stock_coupled.py"]

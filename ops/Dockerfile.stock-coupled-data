@@ -1,0 +1,5 @@
+FROM equifolio-vnindex-ultra-data:20261112
+COPY ml/export_stock_coupled_features.py /app/ml/
+COPY ml/upstream/stock_coupled/ /app/ml/upstream/stock_coupled/
+COPY backend/src/main/resources/models/stock-coupled/contract.json /app/backend/src/main/resources/models/stock-coupled/contract.json
+ENTRYPOINT ["python", "-u", "/app/ml/export_stock_coupled_features.py"]

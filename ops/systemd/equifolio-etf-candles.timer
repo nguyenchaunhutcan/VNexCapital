@@ -1,0 +1,11 @@
+[Unit]
+Description=Update ETF candles every 15 minutes
+
+[Timer]
+OnCalendar=*-*-* *:00/15:00 Asia/Ho_Chi_Minh
+Persistent=true
+AccuracySec=1s
+Unit=equifolio-etf-candles.service
+
+[Install]
+WantedBy=timers.target

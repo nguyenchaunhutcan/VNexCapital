@@ -1,0 +1,16 @@
+[Unit]
+Description=Refresh latest listed stocks and funds on HOSE HNX and UPCoM
+After=docker.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=caotuonghungfb
+SupplementaryGroups=docker
+WorkingDirectory=/home/caotuonghungfb/CT250H_NienLuanChuyenNganh
+ExecStart=/usr/bin/python3 ml/sync_all_stock_prices.py --container equifolio-postgres --database equifolio
+Environment=PYTHONUNBUFFERED=1
+Nice=10
+CPUQuota=50%
+MemoryMax=256M
+TimeoutStartSec=12min

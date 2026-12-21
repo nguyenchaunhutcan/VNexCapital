@@ -1,0 +1,11 @@
+[Unit]
+Description=Refresh the VN100 archive every fifteen minutes
+
+[Timer]
+OnCalendar=*-*-* *:00/15:00 Asia/Ho_Chi_Minh
+Persistent=true
+AccuracySec=1s
+Unit=equifolio-vn100-sync.service
+
+[Install]
+WantedBy=timers.target

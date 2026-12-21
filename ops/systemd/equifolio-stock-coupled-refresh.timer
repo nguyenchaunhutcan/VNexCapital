@@ -1,0 +1,12 @@
+[Unit]
+Description=Check independent stock features every fifteen minutes after the market feed
+
+[Timer]
+OnCalendar=*-*-* *:03/15:00 Asia/Ho_Chi_Minh
+OnBootSec=3min
+Persistent=true
+AccuracySec=1s
+Unit=equifolio-stock-coupled-refresh.service
+
+[Install]
+WantedBy=timers.target

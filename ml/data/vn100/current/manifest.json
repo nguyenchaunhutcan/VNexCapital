@@ -1,0 +1,2989 @@
+{
+  "schema_version": 1,
+  "state": "COMPLETE",
+  "requested_start": "2006-01-01",
+  "requested_end": "2026-11-14",
+  "catalogue_sha256": "ecbf086b6ca6b6737afe04ef64f76e178ba6c012c8f6661689e4a05d4854f361",
+  "membership": {
+    "universe": "VN100",
+    "as_of": "2026-10-26",
+    "effective_from": null,
+    "verification": "PROVIDER_REPORTED",
+    "source_url": "https://www.iwinstock.com/index/vn100/",
+    "source_sha256": "35da11c17d0ea41f33e79d96b942883ff559cd95019298b0d35767083f7b0c00",
+    "notes": [
+      "Provider-reported membership snapshot, not independently certified official HOSE constituent history",
+      "HOSE original notice download timed out; effective date not inferred",
+      "50 visible symbols on HODL VN100 agree; IPAAM ETF basket is a subset, not a complete index constituent list",
+      "Fixed current membership is subject to survivorship bias in backtests"
+    ],
+    "members": [
+      {
+        "ticker": "ACB",
+        "name": "Ngân hàng Thương mại Cổ phần Á Châu"
+      },
+      {
+        "ticker": "ANV",
+        "name": "Công ty Cổ phần Nam Việt"
+      },
+      {
+        "ticker": "BAF",
+        "name": "Công ty Cổ phần Nông nghiệp BAF Việt Nam"
+      },
+      {
+        "ticker": "BCM",
+        "name": "Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex - CTCP"
+      },
+      {
+        "ticker": "BID",
+        "name": "Ngân hàng Thương mại Cổ phần Đầu tư và Phát triển Việt Nam"
+      },
+      {
+        "ticker": "BMP",
+        "name": "Công ty Cổ phần Nhựa Bình Minh"
+      },
+      {
+        "ticker": "BSI",
+        "name": "Công ty Cổ phần Chứng khoán BIDV"
+      },
+      {
+        "ticker": "BSR",
+        "name": "Công ty Cổ phần - Tổng Công ty Lọc Hoá dầu Việt Nam"
+      },
+      {
+        "ticker": "BVH",
+        "name": "Tập đoàn Bảo Việt"
+      },
+      {
+        "ticker": "BWE",
+        "name": "Công ty Cổ phần - Tổng công ty Nước - Môi trường Bình Dương"
+      },
+      {
+        "ticker": "CII",
+        "name": "Công ty Cổ phần Đầu tư Hạ tầng Kỹ thuật Thành phố Hồ Chí Minh"
+      },
+      {
+        "ticker": "CMG",
+        "name": "Công ty Cổ phần Tập đoàn Công nghệ CMC"
+      },
+      {
+        "ticker": "CTD",
+        "name": "Công ty Cổ phần Xây dựng Coteccons"
+      },
+      {
+        "ticker": "CTG",
+        "name": "Ngân hàng Thương mại Cổ phần Công thương Việt Nam"
+      },
+      {
+        "ticker": "CTR",
+        "name": "Tổng Công ty Cổ phần Công trình Viettel"
+      },
+      {
+        "ticker": "CTS",
+        "name": "Công ty Cổ phần Chứng khoán Vietinbank"
+      },
+      {
+        "ticker": "DBC",
+        "name": "Công ty Cổ phần Tập đoàn Dabaco Việt Nam"
+      },
+      {
+        "ticker": "DCM",
+        "name": "Công ty Cổ phần - Tổng Công ty Phân bón Dầu Khí Cà Mau"
+      },
+      {
+        "ticker": "DGW",
+        "name": "Công ty Cổ phần Thế Giới Số"
+      },
+      {
+        "ticker": "DIG",
+        "name": "Tổng Công ty Cổ phần Đầu tư Phát triển Xây dựng"
+      },
+      {
+        "ticker": "DPM",
+        "name": "Tổng Công ty Phân bón và Hóa chất Dầu khí - Công ty Cổ phần"
+      },
+      {
+        "ticker": "DSE",
+        "name": "Công ty Cổ phần Chứng khoán DNSE"
+      },
+      {
+        "ticker": "DXG",
+        "name": "Công ty Cổ phần Bluemarq Group"
+      },
+      {
+        "ticker": "EIB",
+        "name": "Ngân hàng Thương mại Cổ phần Xuất nhập khẩu Việt Nam"
+      },
+      {
+        "ticker": "EVF",
+        "name": "Công ty Tài chính Tổng hợp Cổ phần Điện Lực"
+      },
+      {
+        "ticker": "FPT",
+        "name": "Công ty Cổ phần FPT"
+      },
+      {
+        "ticker": "FRT",
+        "name": "Công ty Cổ phần Bán lẻ Kỹ thuật số FPT"
+      },
+      {
+        "ticker": "FTS",
+        "name": "Công ty Cổ phần Chứng khoán FPT"
+      },
+      {
+        "ticker": "GAS",
+        "name": "Tổng Công ty Khí Việt Nam - Công ty Cổ phần"
+      },
+      {
+        "ticker": "GEE",
+        "name": "Công ty Cổ phần Điện lực Gelex"
+      },
+      {
+        "ticker": "GEX",
+        "name": "Công ty Cổ phần Tập đoàn Gelex"
+      },
+      {
+        "ticker": "GMD",
+        "name": "Công ty Cổ phần Tập đoàn Gemadept"
+      },
+      {
+        "ticker": "GVR",
+        "name": "Tập đoàn Công nghiệp Cao su Việt Nam - Công ty Cổ phần"
+      },
+      {
+        "ticker": "HAG",
+        "name": "Công ty Cổ phần Hoàng Anh Gia Lai"
+      },
+      {
+        "ticker": "HCM",
+        "name": "Công ty Cổ phần Chứng khoán Thành phố Hồ Chí Minh"
+      },
+      {
+        "ticker": "HDB",
+        "name": "Ngân hàng Thương mại Cổ phần Phát Triển Thành phố Hồ Chí Minh"
+      },
+      {
+        "ticker": "HDG",
+        "name": "Công ty Cổ phần Tập đoàn Hà Đô"
+      },
+      {
+        "ticker": "HHV",
+        "name": "Công ty Cổ phần Đầu tư Hạ tầng Giao thông Đèo Cả"
+      },
+      {
+        "ticker": "HPG",
+        "name": "Công ty Cổ phần Tập đoàn Hòa Phát"
+      },
+      {
+        "ticker": "HSG",
+        "name": "Công ty Cổ phần Tập đoàn Hoa Sen"
+      },
+      {
+        "ticker": "HT1",
+        "name": "Công ty Cổ phần Xi măng VICEM Hà Tiên"
+      },
+      {
+        "ticker": "KBC",
+        "name": "Tổng Công ty Phát triển Đô thị Kinh Bắc - CTCP"
+      },
+      {
+        "ticker": "KDC",
+        "name": "Công ty Cổ phần Tập đoàn KIDO"
+      },
+      {
+        "ticker": "KDH",
+        "name": "Công ty Cổ phần Đầu tư và Kinh doanh nhà Khang Điền"
+      },
+      {
+        "ticker": "KOS",
+        "name": "Công ty Cổ phần KOSY"
+      },
+      {
+        "ticker": "LPB",
+        "name": "Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam"
+      },
+      {
+        "ticker": "MBB",
+        "name": "Ngân hàng Thương mại Cổ phần Quân đội"
+      },
+      {
+        "ticker": "MCH",
+        "name": "Công ty Cổ phần Hàng Tiêu Dùng MaSan"
+      },
+      {
+        "ticker": "MSB",
+        "name": "Ngân hàng Thương mại Cổ phần Hàng Hải Việt Nam"
+      },
+      {
+        "ticker": "MSN",
+        "name": "Công ty Cổ phần Tập đoàn Masan"
+      },
+      {
+        "ticker": "MWG",
+        "name": "Tập đoàn Thế Giới Di Động"
+      },
+      {
+        "ticker": "NAB",
+        "name": "Ngân hàng Thương mại Cổ phần Nam Á"
+      },
+      {
+        "ticker": "NKG",
+        "name": "Công ty Cổ phần Thép Nam Kim"
+      },
+      {
+        "ticker": "NLG",
+        "name": "Công ty Cổ phần Đầu tư Nam Long"
+      },
+      {
+        "ticker": "NT2",
+        "name": "Công ty Cổ phần Điện lực Dầu khí Nhơn Trạch 2"
+      },
+      {
+        "ticker": "NVL",
+        "name": "Công ty Cổ phần Tập đoàn Đầu tư Địa ốc No Va"
+      },
+      {
+        "ticker": "OCB",
+        "name": "Ngân hàng Thương mại Cổ phần Phương Đông"
+      },
+      {
+        "ticker": "PAN",
+        "name": "Công ty Cổ phần Tập đoàn PAN"
+      },
+      {
+        "ticker": "PC1",
+        "name": "Công ty Cổ phần Tập đoàn PC1"
+      },
+      {
+        "ticker": "PDR",
+        "name": "Công ty Cổ phần Phát triển Bất động sản Phát Đạt"
+      },
+      {
+        "ticker": "PHR",
+        "name": "Công ty Cổ phần Cao su Phước Hòa"
+      },
+      {
+        "ticker": "PLX",
+        "name": "Tập đoàn Xăng dầu Việt Nam"
+      },
+      {
+        "ticker": "PNJ",
+        "name": "Công ty Cổ phần Vàng bạc Đá quý Phú Nhuận"
+      },
+      {
+        "ticker": "POW",
+        "name": "Tổng Công ty Điện lực Dầu khí Việt Nam - CTCP"
+      },
+      {
+        "ticker": "PVD",
+        "name": "Tổng Công ty Cổ phần Khoan và Dịch vụ khoan Dầu khí"
+      },
+      {
+        "ticker": "PVT",
+        "name": "Tổng Công ty Cổ phần Vận tải Dầu khí"
+      },
+      {
+        "ticker": "REE",
+        "name": "Công ty Cổ phần Cơ điện Lạnh"
+      },
+      {
+        "ticker": "SAB",
+        "name": "Tổng Công ty Cổ phần Bia - Rượu - Nước Giải khát Sài Gòn"
+      },
+      {
+        "ticker": "SBT",
+        "name": "Công ty Cổ phần Thành Thành Công - Biên Hòa"
+      },
+      {
+        "ticker": "SHB",
+        "name": "Ngân hàng Thương mại Cổ phần Sài Gòn – Hà Nội"
+      },
+      {
+        "ticker": "SIP",
+        "name": "Công ty Cổ phần Đầu tư Sài Gòn VRG"
+      },
+      {
+        "ticker": "SJS",
+        "name": "Công ty Cổ phần SJ Group"
+      },
+      {
+        "ticker": "SSB",
+        "name": "Ngân hàng Thương mại Cổ phần Đông Nam Á"
+      },
+      {
+        "ticker": "SSI",
+        "name": "Công ty Cổ phần Chứng khoán SSI"
+      },
+      {
+        "ticker": "STB",
+        "name": "Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc"
+      },
+      {
+        "ticker": "TAL",
+        "name": "Công Ty Cổ Phần Đầu Tư Bất Động Sản Taseco"
+      },
+      {
+        "ticker": "TCB",
+        "name": "Ngân hàng Thương mại Cổ phần Kỹ thương Việt Nam"
+      },
+      {
+        "ticker": "TCH",
+        "name": "Công ty Cổ phần Đầu tư Dịch vụ Tài chính Hoàng Huy"
+      },
+      {
+        "ticker": "TCX",
+        "name": "Công ty Cổ phần Chứng khoán Kỹ Thương"
+      },
+      {
+        "ticker": "TPB",
+        "name": "Ngân hàng Thương mại Cổ phần Tiên Phong"
+      },
+      {
+        "ticker": "VCB",
+        "name": "Ngân hàng Thương mại Cổ phần Ngoại thương Việt Nam"
+      },
+      {
+        "ticker": "VCG",
+        "name": "Tổng Công ty Cổ phần Xuất nhập khẩu và Xây dựng Việt Nam"
+      },
+      {
+        "ticker": "VCI",
+        "name": "Công ty Cổ phần Chứng khoán Vietcap"
+      },
+      {
+        "ticker": "VCK",
+        "name": "Công ty Cổ phần Chứng Khoán VPS"
+      },
+      {
+        "ticker": "VGC",
+        "name": "Tổng Công ty Viglacera - Công ty Cổ phần"
+      },
+      {
+        "ticker": "VHC",
+        "name": "Công ty Cổ phần Vĩnh Hoàn"
+      },
+      {
+        "ticker": "VHM",
+        "name": "Công ty Cổ phần Vinhomes"
+      },
+      {
+        "ticker": "VIB",
+        "name": "Ngân hàng Thương mại Cổ phần Quốc tế Việt Nam"
+      },
+      {
+        "ticker": "VIC",
+        "name": "Tập đoàn Vingroup - Công ty CP"
+      },
+      {
+        "ticker": "VIX",
+        "name": "Công ty Cổ phần Chứng khoán VIX"
+      },
+      {
+        "ticker": "VJC",
+        "name": "Công ty Cổ phần Hàng không Vietjet"
+      },
+      {
+        "ticker": "VND",
+        "name": "Công ty Cổ phần Chứng khoán VNDIRECT"
+      },
+      {
+        "ticker": "VNM",
+        "name": "Công ty Cổ phần Sữa Việt Nam"
+      },
+      {
+        "ticker": "VPB",
+        "name": "Ngân hàng Thương mại Cổ phần Việt Nam Thịnh Vượng"
+      },
+      {
+        "ticker": "VPI",
+        "name": "Công ty Cổ phần Phát triển Bất động sản Văn Phú"
+      },
+      {
+        "ticker": "VPL",
+        "name": "Công ty Cổ phần Vinpearl"
+      },
+      {
+        "ticker": "VPX",
+        "name": "Công ty Cổ phần Chứng khoán VPBank"
+      },
+      {
+        "ticker": "VRE",
+        "name": "Công ty Cổ phần Vincom Retail"
+      },
+      {
+        "ticker": "VSC",
+        "name": "Công ty Cổ phần Container Việt Nam"
+      },
+      {
+        "ticker": "VTP",
+        "name": "Tổng Công ty Cổ phần Bưu chính Viettel"
+      }
+    ]
+  },
+  "symbols": {
+    "ACB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:45:08.332957+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/ACB.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=ACB&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4970,
+      "first": "2006-11-21",
+      "last": "2026-11-03",
+      "dnse_rows": 3653,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 113,
+      "sha256": {
+        "nmquan.json.gz": "3b212c02db245b020797e4685882fa4dc756d2c39cd16295027670263d0c2a54",
+        "dnse.json.gz": "e0d0776b89c0f29d23ace5a9afd1bf6e9e3d0dbaee4ea05296f1ee7967bb0307",
+        "ohlcv.csv.gz": "9ed7065e2864cd7010460cd68f4ce1eca60ef4a013c816f22ab5c75a2536a37d",
+        "dnse.csv.gz": "7f23eda3aec9509e9b7e4b7db76026682eff8ccedaeff0d28774a59edf6ba901",
+        "audit.json": "8602691a82889ce8e58df45eb1889644e2a7e890570f50d463f21ff884db64fc",
+        "quarantine.json.gz": "ec61785ebd352043e4c91dcb3bd7f02198b293ad16848e5cdeabe2d9cf6aaef4"
+      }
+    },
+    "ANV": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:45:08.028716+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/ANV.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=ANV&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4709,
+      "first": "2007-12-07",
+      "last": "2026-11-03",
+      "dnse_rows": 3656,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 283,
+      "sha256": {
+        "nmquan.json.gz": "c18f9c8c7f134d8cb6e66c30d9ea543c458d089dc1ae55b904f1f2d5a255fd28",
+        "dnse.json.gz": "a70158232b88587999f18e718fdfb41e1baf3d2fdf57d437097bf14d8e164e06",
+        "ohlcv.csv.gz": "a494c302cfa476e870b228850fcc3fbe8691929214fa727e000317441136f45e",
+        "dnse.csv.gz": "b641877066de72861ea4e1f410c031c6ecb427d560320c790bb20c91ea46c683",
+        "audit.json": "7189f772337812d5871a0a0d8698e157a335713e9c0e860154a69e37047a575e",
+        "quarantine.json.gz": "550fe49c34a1eea2e83d5370fb32c591a8a01378d85690c5bf0db1c31f9c59b4"
+      }
+    },
+    "BAF": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:45:14.910092+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/BAF.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=BAF&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 1224,
+      "first": "2021-12-03",
+      "last": "2026-11-03",
+      "dnse_rows": 1231,
+      "dnse_first": "2021-12-03",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 23,
+      "sha256": {
+        "nmquan.json.gz": "584c57f5274272304d5d32909d9940ee319848caecc24b585913fa928bcaaa5e",
+        "dnse.json.gz": "6e325548caf5cf63a1cf2fc58e595a412631908d88fc68507f353a3625b81c0f",
+        "ohlcv.csv.gz": "4f101792c7911b65f609f6e6e6e7ae1f9a3095b3a1ebb93da417a6dd535d328f",
+        "dnse.csv.gz": "8412d77afb2d845f1e19134431384a731af7686a12a54d18bf5fd21893d074e1",
+        "audit.json": "52ee080cebc9652885c285dfeae105569dcfc17b4bc84c684e318244f608659d",
+        "quarantine.json.gz": "fcba7b55aa357cd76318591e50b2709f8baca42efb9f03b82f89d85fdb7456ab"
+      }
+    },
+    "BCM": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:45:14.820933+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/BCM.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=BCM&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2167,
+      "first": "2018-02-21",
+      "last": "2026-11-03",
+      "dnse_rows": 2167,
+      "dnse_first": "2018-02-21",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 25,
+      "sha256": {
+        "nmquan.json.gz": "8db14edc394184f7bf009d5b630a4f00c8f85cb438ebab49ec02e5603744cfcd",
+        "dnse.json.gz": "4eeb6b0f4370e00407d1754c10297045f8e6babd9f0fbd49e1a2e2de91e0ebd2",
+        "ohlcv.csv.gz": "0eee24b4e37ca467fe73e24d04c5045dde10836c80e81829a86e90fa4648b91f",
+        "dnse.csv.gz": "613a34f5a25a82f9c494871e60b19a79d968c940c636c0f8bab2a324b9910af6",
+        "audit.json": "92db4f19724d5ae419af3e5a802e59350ebe6e28f06ae02ac0a5a58e98a1c0c5",
+        "quarantine.json.gz": "c929d43ce4278de4ac9af49248ca2aef659e5679fde8d0f5c958335ac7bd0491"
+      }
+    },
+    "BID": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:45:20.711673+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/BID.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=BID&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 3183,
+      "first": "2014-01-24",
+      "last": "2026-11-03",
+      "dnse_rows": 3190,
+      "dnse_first": "2014-01-24",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 13,
+      "sha256": {
+        "nmquan.json.gz": "574a861e0fc58fd88fb56f02a846902c33eb93fbfb810e196e7afd66368815f0",
+        "dnse.json.gz": "935ac2a8677122ec8c87237656233d0b2ac72fff03168e0eddaec4cb692d78bc",
+        "ohlcv.csv.gz": "17ce4bfae0f891baace895db56d7968b26c385dab957e5c7807aa879bac5ef5c",
+        "dnse.csv.gz": "bbff25cb296032d988fca9bbe499ec5eccd44aa84ed0f19244f39d3d5099bd16",
+        "audit.json": "95b138770c701142b1835101a3e8c49c244475851c874ff82a3cc414ef101242",
+        "quarantine.json.gz": "ef0aeecde32733208c390f144f4da7a98f1af2cb1f85f5d32dd1833bacd3a351"
+      }
+    },
+    "BMP": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:45:22.410108+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/BMP.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=BMP&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 5064,
+      "first": "2006-07-11",
+      "last": "2026-11-03",
+      "dnse_rows": 3656,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 25,
+      "sha256": {
+        "nmquan.json.gz": "31082d8ea59c28ec9a343a65ed3178328cbb9d47fe64ced91bd51b5c0eec8af9",
+        "dnse.json.gz": "dfe7b83ed7574bcf65d5cb6a952069db791ae7cdf02f157280b523e82dbb7522",
+        "ohlcv.csv.gz": "9565106ce59a871bc48289eb558ed9f1affe5967cb50d142e9ff153bb0b1383b",
+        "dnse.csv.gz": "d4c8fb5a667cbd269dc5716be1c1ef914a3b3b4d4b191323861b30461fdecc96",
+        "audit.json": "a629de22057fafeeea4408321aa101e7b386e86518b9c8ff6be5acabb8a24941",
+        "quarantine.json.gz": "c0c2e447276f55c78fe8762691d8b410e84298a522e0b9248191de77f147dec6"
+      }
+    },
+    "BSI": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:45:26.448363+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/BSI.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=BSI&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 3811,
+      "first": "2011-07-19",
+      "last": "2026-11-03",
+      "dnse_rows": 3649,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 163,
+      "sha256": {
+        "nmquan.json.gz": "77a31b077a9361dd2e4664d294c859663cdfce8d66412f9b3dfb4df4d20f7870",
+        "dnse.json.gz": "15c4a437da35a38a65cb3a0b3c8811ceab490fd7c1fd122388b6aa1a084a2253",
+        "ohlcv.csv.gz": "5266ec929559e6846fe0cd53834f1ebcc4846ad03bc4351e8538dae7b928b9b3",
+        "dnse.csv.gz": "9a49a9f5be29f32ffe603c222f4b73472aac95caa1bead4679d5843962963b80",
+        "audit.json": "8eee4a26e2fb1f1caef706c51b00a3e84cc713fcb45cbb2e6d47a0ba72aa370e",
+        "quarantine.json.gz": "c0ba2e90b56fb8e2b932c4a35502c0f450f1735757d80f2803b7a8b3e63443c1"
+      }
+    },
+    "BSR": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:45:28.440589+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/BSR.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=BSR&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2160,
+      "first": "2018-03-01",
+      "last": "2026-11-03",
+      "dnse_rows": 2165,
+      "dnse_first": "2018-03-01",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 38,
+      "sha256": {
+        "nmquan.json.gz": "ee356620b214d23fada68896aaa67194a19c7056a33bd5df6ff19410919fdb6b",
+        "dnse.json.gz": "dc043ce9500652138ba72782b8966fe1ec0fb2a530ecd38c6849c9cc143b5007",
+        "ohlcv.csv.gz": "a308cb0abab49220865725082ff58377a7f065e150124361e243a70b74395798",
+        "dnse.csv.gz": "b8b0c788ce1c4999007423cb1bd3cf3a904cdc729a255b5355621961d17e107a",
+        "audit.json": "604d48e7e36a9475c0d8817c35b40f7820a2938e89a87c4c2be7cf58c1130813",
+        "quarantine.json.gz": "a0cd99620974508175e818f297d1c1e222b2368a61f476e3f6428e62d3f873b1"
+      }
+    },
+    "BVH": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:45:32.332655+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/BVH.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=BVH&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4333,
+      "first": "2009-06-24",
+      "last": "2026-11-03",
+      "dnse_rows": 3656,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 20,
+      "sha256": {
+        "nmquan.json.gz": "57edb3569a32e5137671ed3721148f8400ce17aea82d671087324303e67b6826",
+        "dnse.json.gz": "0928ab870ac6c83fcf799c64efa848495a62155bbe46c3c93c430abc522d3f7e",
+        "ohlcv.csv.gz": "6f34a611c7aeb404d7dff4d131989a784648f117f03e0b07ef206116bd50cd63",
+        "dnse.csv.gz": "8a40ed9c5f7241b8ece34e777a25b1d67104dff090c37f1ef4b44b6f1faa912a",
+        "audit.json": "d4ce311197ad24365bf541e0b0e9886385075cb0cfd0e4dc59cd803cd9e850d3",
+        "quarantine.json.gz": "04e9b03949645a811d9df85e0b82c33aaa4039df02b812102b297a4f1bf43ea6"
+      }
+    },
+    "BWE": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:45:34.445409+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/BWE.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=BWE&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2319,
+      "first": "2017-07-20",
+      "last": "2026-11-03",
+      "dnse_rows": 2325,
+      "dnse_first": "2017-07-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 22,
+      "sha256": {
+        "nmquan.json.gz": "94172a9c7004ad06591bc5a7b39da307d55e6225c277b5a33d50e60b8206f441",
+        "dnse.json.gz": "183c8af34dd57e0a77608a868d65f0b6f2f631ad0176cc03e8e86c65ca99e8e1",
+        "ohlcv.csv.gz": "63d5c52da6c527a64da87b8bf2fc490c4edb43600e3cb69add63a0374df9778c",
+        "dnse.csv.gz": "aa49f05a9fc2b3fd979a42a3399b6c5a466afac3e9c2ef881e7de87c3475e111",
+        "audit.json": "29f3abfc9540d8adf0eb74c43fb4fbec9ee6cd5eb50e62a10f3897bafa936536",
+        "quarantine.json.gz": "bb65ff6d07046f231423532a1be753ddcd168055e3c89dcc6d62d07da00aeb88"
+      }
+    },
+    "CII": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:45:38.627677+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/CII.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=CII&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 5102,
+      "first": "2006-05-18",
+      "last": "2026-11-03",
+      "dnse_rows": 3656,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 19,
+      "sha256": {
+        "nmquan.json.gz": "803fdfe31f14fe0a50232ab27f9a5a2ee09cd980ba2cf2c617b28feecf45821c",
+        "dnse.json.gz": "d54439e734e3faa42d9258a316f564741c501a319331e6c33b4fd7a4e3a5ac9b",
+        "ohlcv.csv.gz": "02606a6523d43c5992fcfa6e8d3c06793fd3db618507e1f74f4b6996bca756a0",
+        "dnse.csv.gz": "36f5fb4ca88635dbf2347fa688dcf4c4cbe44b48d83d8fc87a563c3b377a8e1d",
+        "audit.json": "4e8140db740e0222118f05eb70078cde689a40ac1e760843e4a6ad7b1786e9d1",
+        "quarantine.json.gz": "2f0acc23c1cdbd515741883c1b7325db8f523a0a7cf2a9eb17ae0c2a9b79cb09"
+      }
+    },
+    "CMG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:45:40.548664+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/CMG.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=CMG&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4183,
+      "first": "2010-01-22",
+      "last": "2026-11-03",
+      "dnse_rows": 3655,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 130,
+      "sha256": {
+        "nmquan.json.gz": "7aeb687ad1fe5a6eb53860398ef6bdb77d6b39949c4f963c09f0f5cb3347b1f7",
+        "dnse.json.gz": "633e73512cded4032a089ca1034920f40d07f7e6a8ef45091fc46a88e927fe57",
+        "ohlcv.csv.gz": "f60d0b26b3655133e5e1ca43339c156b4853217c6e3e208aa465d26e027497a2",
+        "dnse.csv.gz": "29cf01a4677792c3cb55e30b36c1aaa4e8ee3a4d0b721f4fb4871aaf4548da6e",
+        "audit.json": "b4bcabc7ffc6c3cc3969def813342706032efe4fae5079b52872ae6c36f28052",
+        "quarantine.json.gz": "b364a9f44c6bbd0871b09a17edb9d3625a370747aaef448dda28a351d37cd88e"
+      }
+    },
+    "CTD": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:45:44.326546+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/CTD.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=CTD&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4185,
+      "first": "2010-01-20",
+      "last": "2026-11-03",
+      "dnse_rows": 3654,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 33,
+      "sha256": {
+        "nmquan.json.gz": "85226e6dce2ba2531295a2fee82466b63c9ba81abdb841d4c3280935029f8cb9",
+        "dnse.json.gz": "9ec691c95cced978d630d3168f3c0d6665c40b269c0771d9802dd5dcabcab407",
+        "ohlcv.csv.gz": "611e6aeba178e2e5d0563d80255400935d0ee27116efbbe0fc8836ce5b1089c8",
+        "dnse.csv.gz": "3a8048c7425c405c890217e57337497fc350571669935a19c168e7c7865b298e",
+        "audit.json": "18672291068582e88b121087792f48a3cffa415f80553f3f9e761a28fed8be40",
+        "quarantine.json.gz": "df08a0b2f2a7b4067d633a32f5feaa9bd1a0f8d46a3fa96cd18451840e57c72d"
+      }
+    },
+    "CTG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:45:46.349700+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/CTG.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=CTG&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4317,
+      "first": "2009-07-16",
+      "last": "2026-11-03",
+      "dnse_rows": 3656,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 17,
+      "sha256": {
+        "nmquan.json.gz": "4917706d51056259edcc8c0131e4adb9fe08a4107e7403ad06b817e71bcd5830",
+        "dnse.json.gz": "dcd06351652e2f5744416428404fe18cf79f1ee0f0dc47ea1953e6f4ab8d7455",
+        "ohlcv.csv.gz": "4f49c1c44b7a601ab46362de82c3a5aecedfdba99bdebb8add14b8f3ea2f870b",
+        "dnse.csv.gz": "cd35b3ffeb0812589f67136ac5af9a817a727400cb556b033c8bb6e3c54c9b4f",
+        "audit.json": "1681a07a41f2252604954de9b033c97b318ba2e3057c20e8cf55dffb07673dac",
+        "quarantine.json.gz": "9e8144ab872d85fcea22210bc52f5e64e822f3b9a6244b9bcbcfb5d79e0ffa79"
+      }
+    },
+    "CTR": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:45:49.830385+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/CTR.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=CTR&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2243,
+      "first": "2017-10-31",
+      "last": "2026-11-03",
+      "dnse_rows": 2246,
+      "dnse_first": "2017-10-31",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 34,
+      "sha256": {
+        "nmquan.json.gz": "e46e8fde77ba06f78b7b67649de58c322b6f54b13bd2eecbb3fa53664ed51c28",
+        "dnse.json.gz": "aacc2e906048be13c208e5567fd8291ca274a33af5d81dcab7659a00fe7dc7d8",
+        "ohlcv.csv.gz": "65a2d9e79ed5255b36009635225916fa9879bdd0c596a1b704b4be6101c1743c",
+        "dnse.csv.gz": "baad71b371d0cba03c954be2aabddc4ec514231b8f434f39b8feeeab5df0df52",
+        "audit.json": "922b72cf9e72dd0b796292cad1965190c8de8dd3125647c53bd3ef6697d2f449",
+        "quarantine.json.gz": "71447cb36cf414dd7226ed94e70fa54099b130ea528884d955f840f5a0044e84"
+      }
+    },
+    "CTS": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:45:52.555879+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/CTS.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=CTS&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4303,
+      "first": "2009-07-31",
+      "last": "2026-11-03",
+      "dnse_rows": 3610,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 303,
+      "sha256": {
+        "nmquan.json.gz": "cbfe997232b43271eec9d83b7b19bf108262157f2c1c62c21ccebca3adde3092",
+        "dnse.json.gz": "cbc5cf20cf4771dd6e79886f17ff6fa9373f1079448e5626580c85bd8f27f0ac",
+        "ohlcv.csv.gz": "02f110ab74b1c2603167bf75951f8481826ee52be22a665a2c42ac2434928348",
+        "dnse.csv.gz": "2d3aa9aa79390d18c08a219eea6643bf5a434c75a3914cada9297aedd403d84c",
+        "audit.json": "eaa5da0df9aff2e7eed1c1b0bc8e33c6271008a980e03ea31373678ebe37e87e",
+        "quarantine.json.gz": "0c44b0e6e2fa84d1ea05751788bcb287fe2a3c6dee02f50826d5689d270bc7c3"
+      }
+    },
+    "DBC": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:45:55.730657+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/DBC.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=DBC&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4644,
+      "first": "2008-03-18",
+      "last": "2026-11-03",
+      "dnse_rows": 3649,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 78,
+      "sha256": {
+        "nmquan.json.gz": "65ff9c247b01899f4c6ad6e4b8f1d5b92acd2f2da1e5defdd327ea4f371394df",
+        "dnse.json.gz": "87049d88d19478abda771cf2b3b91d197f7d0e31f4285776c80d45bb80007eac",
+        "ohlcv.csv.gz": "f7ca4a10115aeee692de2cac4241a8c2a4f7b0eb4a9fa117abbc981e6fe6225a",
+        "dnse.csv.gz": "da4c8c382fefba73d494efffae7a2027835bc7904a98d354e619e3d74b658f73",
+        "audit.json": "4112340610a5a8085d9386b0631fd6bcf816a411807b91ed27b6eb3f47289225",
+        "quarantine.json.gz": "96c3c91426772d7db1beb1ff9867615e1fc7547e69303b4a9e0982aa20d4ec7d"
+      }
+    },
+    "DCM": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:45:58.852420+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/DCM.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=DCM&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2897,
+      "first": "2015-03-31",
+      "last": "2026-11-03",
+      "dnse_rows": 2904,
+      "dnse_first": "2015-03-31",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 15,
+      "sha256": {
+        "nmquan.json.gz": "a651b787e862ee7fe9ecc30b9db73cb8065b22da96b77edcefd8869527daf919",
+        "dnse.json.gz": "2b047fa09304497b54d0ae6d365959be98855af4c3ab51bbe342c10fe88e91dd",
+        "ohlcv.csv.gz": "f89b4451a3548e8cd6fdbad9e5e1629c9c384c018570364536865fbb532b33a5",
+        "dnse.csv.gz": "a24acefa3363d3db466dd6ec4c518aa89c23cb6680bdcb91d78a9e03f83918a1",
+        "audit.json": "0bcdd87ccec49d230039d6ac796f9d111dbaefaf4a3879e28eccf8eb3fb3339a",
+        "quarantine.json.gz": "943bc7f85f5105bd0952a60a7a3a23246d4a172421e84438d2b38cad5aeb9641"
+      }
+    },
+    "DGW": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:46:01.648143+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/DGW.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=DGW&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2812,
+      "first": "2015-08-03",
+      "last": "2026-11-03",
+      "dnse_rows": 2819,
+      "dnse_first": "2015-08-03",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 43,
+      "sha256": {
+        "nmquan.json.gz": "63bfd6d5f82cfb1cea7fca7fd150aedf346c906c6d38fc0ec0ebaa3f26d057d7",
+        "dnse.json.gz": "827a76ef1bbe5c467f0bd44d2795c0119c4228cf199bdcc8b69e810bb6aa6845",
+        "ohlcv.csv.gz": "67acd615e392de3df782c0d40294c4cbe46005daf6e0a36c4d5382d0f5814758",
+        "dnse.csv.gz": "5ced45e2499ccbbf0a919e5f81d82917bc14506c956fa59364cf15902f42dc2f",
+        "audit.json": "2ce22f8fcb31f0f05259059c54a79bc033ca133e23baead727b82ffd0039832c",
+        "quarantine.json.gz": "0c9b6aced5b9364a5c96905955d8738bbc57c3e1601cbb605e4aa2e7b2d9c55e"
+      }
+    },
+    "DIG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:46:04.807655+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/DIG.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=DIG&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4293,
+      "first": "2009-08-19",
+      "last": "2026-11-03",
+      "dnse_rows": 3655,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 53,
+      "sha256": {
+        "nmquan.json.gz": "1f0a9896de34a91951826ad650cba21102d173a7ca88120394e48af30127bce1",
+        "dnse.json.gz": "cffe77178d0eb87220a17c9ae15f7e4acfbbcf831b480eecd1bcb92e0d19b2c5",
+        "ohlcv.csv.gz": "e4d41abd2639415faaa4d7625703b11ce292b0277b8c2735fd443fe1a76e9f0b",
+        "dnse.csv.gz": "a8e8c0c22469b714e1cfbb6d437ea589b4c1bdf4a00da08772a68610f7e946eb",
+        "audit.json": "1add3c65873629fe5fc996cccee02223506d2f676a7255eeaa5d3ffcb05853c7",
+        "quarantine.json.gz": "6d5f02be39f16dbd32a3ed3e167a3190d2cd76169e559b0af564bee86507fe41"
+      }
+    },
+    "DPM": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:46:07.814170+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/DPM.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=DPM&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4733,
+      "first": "2007-11-05",
+      "last": "2026-11-03",
+      "dnse_rows": 3656,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 19,
+      "sha256": {
+        "nmquan.json.gz": "1d8c01e10e151f2361f8231483b2a192f5c4f9a166977233fcdac4fee1c9de34",
+        "dnse.json.gz": "57b51fb140fedb2327b2cf4f60416f3a6f15dbe229788b35bb4f2a91469f6308",
+        "ohlcv.csv.gz": "99422065c24def7afb125bd9e3504291ad9608e5faa5785fc302b5d85f00ea8e",
+        "dnse.csv.gz": "f15714b7f104fd7c67a7516db981d8ec96b1b1792d09813f0ef20aab8aacdb8e",
+        "audit.json": "65468fdbb608188e1952a78ee48cf0a0aa7bf9244fd18b2661799b54ebbdd9b1",
+        "quarantine.json.gz": "c0ab7b9eab8c2a93e75bdc5945b6f25025d799ada90062d9b97a88f5aea2187c"
+      }
+    },
+    "DSE": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:46:10.051942+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/DSE.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=DSE&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 585,
+      "first": "2024-07-01",
+      "last": "2026-11-03",
+      "dnse_rows": 593,
+      "dnse_first": "2024-07-01",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 0,
+      "sha256": {
+        "nmquan.json.gz": "22a847444ed3755a61a2577225364383fb0a0941bc78c3912849150a665a56ae",
+        "dnse.json.gz": "b9d2ffa8358a7f061b5501c63df4c6f90e969068dc97e2481b1494d0ef1bb86f",
+        "ohlcv.csv.gz": "71a2982f357bb2c0b340353390789008d251fe15a21e179b4c833b57d32b774a",
+        "dnse.csv.gz": "1a7439e3860bbe622096c90775ffc472414f4da82e9f0aaeb25842740475e7e9",
+        "audit.json": "7aca80efcaa6333cecfc424e7e238dca403b3d15325ab45f43adb6915b6a1833",
+        "quarantine.json.gz": "fcba7b55aa357cd76318591e50b2709f8baca42efb9f03b82f89d85fdb7456ab"
+      }
+    },
+    "DXG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:46:13.930988+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/DXG.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=DXG&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4205,
+      "first": "2009-12-22",
+      "last": "2026-11-03",
+      "dnse_rows": 3655,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 92,
+      "sha256": {
+        "nmquan.json.gz": "73768a3fe7c4605d6c7d8ffd1417504aadef2e8cc93d6d62a00b3184aeb5d49f",
+        "dnse.json.gz": "7ba85b22f5825c43cf0ec5b76ffa9af8bf295a425437dc87bf313058f6f75c96",
+        "ohlcv.csv.gz": "c8de150cd7e92e109f4dc34e032950d828ba1f1e59b17ac513cc233d40d0a864",
+        "dnse.csv.gz": "384dcc8a9603cf6f4bc588bf9880b26b8b02dc9dec4b0e37052295c6d6e18280",
+        "audit.json": "414327cba74dcefcd43153ecb7dcaabe89eefea628d4998b80b5d6d949045563",
+        "quarantine.json.gz": "7d9f80b325427bad43388788872af9c54c928808c884a638a7f6cd2387610ba0"
+      }
+    },
+    "EIB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:46:17.233533+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/EIB.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=EIB&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4245,
+      "first": "2009-10-27",
+      "last": "2026-11-03",
+      "dnse_rows": 3654,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 11,
+      "sha256": {
+        "nmquan.json.gz": "5af9bec41ca2c45777e66c97cb1e5de04c0d3104dcfee1618be5983fa8aca2fd",
+        "dnse.json.gz": "3222b1b6b2106a29769b58461466f38c445d6b8674442279c761250daa1cb083",
+        "ohlcv.csv.gz": "fe81a8d03198a8ebeaa7182ee045257f5cb5081697351520bfb27f1a35f7247e",
+        "dnse.csv.gz": "e47e58901f6dab61d8a1f006954e792e116e1b2923013051af9a9bd0787b72da",
+        "audit.json": "e9d539b683ac539c34a7648b9304fd28539046449045aa91bc862884731b4eca",
+        "quarantine.json.gz": "c4daa1fa77d4231730b4eed10e846186985a3b9156a060a6f4db160b7dbafba5"
+      }
+    },
+    "EVF": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:46:20.118871+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/EVF.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=EVF&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2050,
+      "first": "2018-08-07",
+      "last": "2026-11-03",
+      "dnse_rows": 2051,
+      "dnse_first": "2018-08-07",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 29,
+      "sha256": {
+        "nmquan.json.gz": "c22818a3e53187ba68ec41a47d86556a36592cba0f48aed133b74e44f497a49e",
+        "dnse.json.gz": "c148d828b7fa1bb5d2d54eb7a70e1c4300918a90068d8c30d622e2d35d6db485",
+        "ohlcv.csv.gz": "c2761f609b21ed9dd61a791521d9da1c23ddf91d03dc2629d3f759a4e4192c01",
+        "dnse.csv.gz": "846b44c76daaea0606b3b0d32649d9672254ab2ad9ceda559cc558fa405a933d",
+        "audit.json": "8cddaab136ed58685662f28c6f3ce8103ef168f94684b0eecf6635d00634f701",
+        "quarantine.json.gz": "69ddd35e274d7a1ae53ce9ebcb09b4f4ba3fc9385fde68de831d188959c22b11"
+      }
+    },
+    "FPT": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:46:24.713643+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/FPT.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=FPT&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4954,
+      "first": "2006-12-13",
+      "last": "2026-11-03",
+      "dnse_rows": 3655,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 24,
+      "sha256": {
+        "nmquan.json.gz": "861ee7197ece2d50b6d644c01c3e04d9ca4c4ed0026ca43ba3c92d45d4f1bf7e",
+        "dnse.json.gz": "6c423be2dbdd93ffb90dd9114322d4e4d381e898026b2acd71ee7ba257776b4e",
+        "ohlcv.csv.gz": "21366065c460dabdac212015ffcff18b0e9c120bf5ce7ff81beccf07434d887f",
+        "dnse.csv.gz": "4f0a7f6a77e62d72a561e47b189348a7ea4258b03b74de871812b9121ff51ef1",
+        "audit.json": "92dcab845290aa220fa454ea7c360140458fe475b8ed0be1c7ff35552befc4dc",
+        "quarantine.json.gz": "2b28823df4863c02065d22708bca6460accd41f5f6af34a627a6248d949496cf"
+      }
+    },
+    "FRT": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:46:26.574783+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/FRT.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=FRT&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2129,
+      "first": "2018-04-26",
+      "last": "2026-11-03",
+      "dnse_rows": 2134,
+      "dnse_first": "2018-04-26",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 8,
+      "sha256": {
+        "nmquan.json.gz": "60edc92c7b56aa774de22769abdfd84e46d8c3eb395207ab4ac0de0c2e540aaa",
+        "dnse.json.gz": "1b2defe387a2201a403ce3dbde2c2e5997adf38d1bce522720d092fb391f2358",
+        "ohlcv.csv.gz": "ad74c19f37457d09fa2b8d99beccfa564c758023fd1af358b9205ea765dc2bb3",
+        "dnse.csv.gz": "ac7646e42f1cff284c097054700cdb296ac61022ef826e1715812ec7b4e2dff3",
+        "audit.json": "ee05549aeb702302c0dfe9372f39b91bd63e1547f510e9a26c3442bacc6e370a",
+        "quarantine.json.gz": "eafb1abd8d8c8339b8d029751c0b2a5249cd8ec3b55adfd796225f17447d5575"
+      }
+    },
+    "FTS": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:46:31.125013+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/FTS.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=FTS&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2445,
+      "first": "2017-01-13",
+      "last": "2026-11-03",
+      "dnse_rows": 2450,
+      "dnse_first": "2017-01-13",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 35,
+      "sha256": {
+        "nmquan.json.gz": "68430de4f28b0ebe60d5cda74aaa55ff3a66bf11b068f4b2ab5375ae680cd1f2",
+        "dnse.json.gz": "936456507091dda593201aac41c75a860416957937d9f44804693ff939613b26",
+        "ohlcv.csv.gz": "bd0aa7fc30e346e8c9a4642dd69ff0d5d0aa87211ad4021b07f7fd0883807247",
+        "dnse.csv.gz": "f9aa419a6a460623e87aa68359ade4e83e332c92ee063627fa5ac6537befa4fb",
+        "audit.json": "cd7f203e35824f2119d4ab0353c34741dd004236773edb8238f0a69e6f69152b",
+        "quarantine.json.gz": "4a5acf2489e6b01353831900be00870c9f98cb1ba5726c67a4036021c119d003"
+      }
+    },
+    "GAS": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:46:32.750350+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/GAS.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=GAS&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 3608,
+      "first": "2012-05-21",
+      "last": "2026-11-03",
+      "dnse_rows": 3614,
+      "dnse_first": "2012-05-21",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 15,
+      "sha256": {
+        "nmquan.json.gz": "0f5635a1a1ddd3b6d1d6c24fd1251c77072fc9f844101cbbd20cdabf106609a0",
+        "dnse.json.gz": "16d63b42f5886b06716160c7c71e29595e70992322eef317b7b46b1a2566d70c",
+        "ohlcv.csv.gz": "a29f4f9ac9c9a3991a0e468cc49f09885c0538ff69b424ab893ca9468dff3247",
+        "dnse.csv.gz": "40956c5f64f86754d6d37c283c2e7663d811b907b334924f3535c20ba668e260",
+        "audit.json": "6f841caf9393a1a214adad8c04963855963c5821bc08a2df22ee7b23b6565845",
+        "quarantine.json.gz": "6cfce3c6199fa5af9edd7ed8bdfa78ebea680269990d35742feb6948c6910b24"
+      }
+    },
+    "GEE": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:46:37.533636+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/GEE.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=GEE&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 1145,
+      "first": "2022-03-08",
+      "last": "2026-11-03",
+      "dnse_rows": 1136,
+      "dnse_first": "2022-03-08",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 28,
+      "sha256": {
+        "nmquan.json.gz": "0a4559ac83682ee5ffaaad5021344adc6259932b0bcea3f6e10c871f9dec4a93",
+        "dnse.json.gz": "6e0b5b1a33d5b400735dd1ae465c78d91ac4922d167182475757197fa4332434",
+        "ohlcv.csv.gz": "46dede0e28e1ac7f5f990dfa060b83a0768327527cb2157dee674920ea551ff6",
+        "dnse.csv.gz": "bd9e84a51ca653f8fa2656816825e9dd53118841531b9b49a810907af61daf1b",
+        "audit.json": "03f4433c1a224879a1eff47a8c90b982cbcaeee0fcd7d61995321fbd0336d7a0",
+        "quarantine.json.gz": "fcba7b55aa357cd76318591e50b2709f8baca42efb9f03b82f89d85fdb7456ab"
+      }
+    },
+    "GEX": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:46:39.214719+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/GEX.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=GEX&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2750,
+      "first": "2015-10-26",
+      "last": "2026-11-03",
+      "dnse_rows": 2755,
+      "dnse_first": "2015-10-26",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 301,
+      "sha256": {
+        "nmquan.json.gz": "fea0da83adeb95b395e183b9dd65ec7828aa07169e796b00eba32312c8cf4500",
+        "dnse.json.gz": "5f83d5a684e2aaa043623dbfecf451515189b8e47da4b593c3398b8d762a966f",
+        "ohlcv.csv.gz": "542d3161fb05163f2ae1f7017a8a6788433c1eeecd4ce99e3dfaba42d6e2c583",
+        "dnse.csv.gz": "1f9a3a3652f5af4430a3f9d270a5f1e0da3a07dc30b6d2d1e77cb42d58fe5154",
+        "audit.json": "59585c642fe6622bb428fe6e71aaafc0cb1e1d736a2549805b1c38fcc651015f",
+        "quarantine.json.gz": "a89b85fe5746302ed032fa8e837c9751f1b24e33cbf13f3266aeff5dc885dd9e"
+      }
+    },
+    "GMD": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:46:45.723280+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/GMD.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=GMD&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 5191,
+      "first": "2006-01-03",
+      "last": "2026-11-03",
+      "dnse_rows": 3654,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 16,
+      "sha256": {
+        "nmquan.json.gz": "0d8eebbba94e98cae7ae277a043a36e50cb211a8964ec31ca739cfc17050416b",
+        "dnse.json.gz": "8efe49d070ab4661ddc66151e6778b037bccde5fdc7592ee7f5e466834e28dca",
+        "ohlcv.csv.gz": "a4dc54d5c24f25c0c1329a36dd1af69c9b7076ab0f32f1b111ab48d516e20d77",
+        "dnse.csv.gz": "e772a6cee657ec29a7b574a8485b8eca76d3a6fe24308de59f3573823d6555db",
+        "audit.json": "24af1c9fa62e951ec2b1adffa1acf8a0e6c83a6c515fa5c134a0fe7cd6b7414f",
+        "quarantine.json.gz": "6ca27f4244dfc10eac92d074aef327aab8e5e8fbb8713dfd7fd0cf486b83c4b5"
+      }
+    },
+    "GVR": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:46:45.508080+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/GVR.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=GVR&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2147,
+      "first": "2018-03-21",
+      "last": "2026-11-03",
+      "dnse_rows": 2155,
+      "dnse_first": "2018-03-21",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 26,
+      "sha256": {
+        "nmquan.json.gz": "7f28992e4eadcc29e6ebdc30aa45a21cb49e38289951e349d0c63a9dac90f09b",
+        "dnse.json.gz": "4054daf8b2cce78f7004256f7263497b8bf29d186ec438d14fed1a78747b52e9",
+        "ohlcv.csv.gz": "a9adfd4c56c2066f75a854492b1471579170db9d1d06812ef62ab72da450610d",
+        "dnse.csv.gz": "2ee1876a3613857da1543328dc4e688b74ae0a213852815a5d2b51e86974ab02",
+        "audit.json": "1e9481e6975cecb972f52ca1e1b4669455500c6d4d2d24aaa4a747f977b12c2e",
+        "quarantine.json.gz": "d7f8d5f58665d5e3a7f406945c5828b18d7f168b99c918256737cb77d3d4a1c9"
+      }
+    },
+    "HAG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:46:52.618051+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/HAG.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=HAG&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4456,
+      "first": "2008-12-22",
+      "last": "2026-11-03",
+      "dnse_rows": 3653,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 13,
+      "sha256": {
+        "nmquan.json.gz": "54cf99af4430aa1d11b1f96c0d8288a1f7ba7ea191fa9d66c2aade874eb9ff44",
+        "dnse.json.gz": "a9fa5f0247f2c2ee181fdce6583b678aeb0db6f91bb9e63fa5aae5942adb8b6a",
+        "ohlcv.csv.gz": "3fa306e225c873254928feed585b051692e86b03318314d105c3d6e4e9444270",
+        "dnse.csv.gz": "2a94425e884e2e84071dbbd006716031ed7feafc25cfed8af9a0d1f1d92a473b",
+        "audit.json": "0fbcb495d12b2aa0173fdaaa1703a00e7109744eab173154ebcbf2f6e1ad129a",
+        "quarantine.json.gz": "f1afa8eb35e70eb387614aad4143fc182573248c534d732d9ed847d1b3a0c562"
+      }
+    },
+    "HCM": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:46:52.613882+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/HCM.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=HCM&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4359,
+      "first": "2009-05-19",
+      "last": "2026-11-03",
+      "dnse_rows": 3656,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 154,
+      "sha256": {
+        "nmquan.json.gz": "7175c2ef669fbf73c3d4a4821067945fe471a51faf331861a39fc88d5b1a7fc3",
+        "dnse.json.gz": "a1b8ef19f76ccd2ad18067f7906eef35bddb605d9d151849ae72ed2be521680a",
+        "ohlcv.csv.gz": "101a032331ab41ac54b23437158e387274c446b6039318f298953764dcab8d10",
+        "dnse.csv.gz": "7659c268a73cb4eaddfcbf4dd914bdfa0864ecf2b03bff177f8625120846f73b",
+        "audit.json": "d54565b9a41d3eb2aceb91882bdec1cd86d3fd35ee3a65e0abc49689ee50f72f",
+        "quarantine.json.gz": "6aaeef394b16b84785f02aa473aef01bbd000343c99b718938e89aae9df144c2"
+      }
+    },
+    "HDB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:46:58.416684+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/HDB.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=HDB&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2200,
+      "first": "2018-01-05",
+      "last": "2026-11-03",
+      "dnse_rows": 2205,
+      "dnse_first": "2018-01-05",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 18,
+      "sha256": {
+        "nmquan.json.gz": "a375bd72f69e45bcfc3c17b1d668de6c8fa960dbdb1832429870bf1c99987ad0",
+        "dnse.json.gz": "dff990102628bcf0e4cebe5da831a94df3a3ab7b101280f2b933f9b74f29af34",
+        "ohlcv.csv.gz": "20a83c8a8bf0fc5c530953d99ad57ead6d12aec7abe9ef09167268d00d022a0b",
+        "dnse.csv.gz": "b7d5c97f86ab21b18a3437597c152ef3667b9ae7fb60044a7c1fd4cda0a47ecd",
+        "audit.json": "09535f90e306f707d247499922456c46b9cf32a406cf02aebb328f5c47275b5a",
+        "quarantine.json.gz": "d13cfa93d20713ac47997ea51a1dad4a30794a4cf6db4ef3e5d7ee75ebf6ad05"
+      }
+    },
+    "HDG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:46:58.812394+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/HDG.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=HDG&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4176,
+      "first": "2010-02-02",
+      "last": "2026-11-03",
+      "dnse_rows": 3654,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 180,
+      "sha256": {
+        "nmquan.json.gz": "f5d3faf3c7922e2edf90f638a621dcb3fd15a717817f529e79c81eba28882169",
+        "dnse.json.gz": "ab8191288104e8ba82f937e6b70f133f1a4f605f5a5e1685755de640e1b78de8",
+        "ohlcv.csv.gz": "3054fba6ad0b647fefac86294d06fa188743bfccc2190b51e0c0c32a1848978e",
+        "dnse.csv.gz": "feab8e7ff8437c19acb51dd9ad685c59616b784443d7f3129144a3918ebf6ba6",
+        "audit.json": "7342f143d078866ce497fc1fba68dffde962e843e292aefd550f7930b08fc02b",
+        "quarantine.json.gz": "5afbac33c4292c5a32b34db83acd4003265733fdff4500a526364ab4ed66d395"
+      }
+    },
+    "HHV": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:04.040411+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/HHV.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=HHV&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2707,
+      "first": "2015-12-18",
+      "last": "2026-11-03",
+      "dnse_rows": 2707,
+      "dnse_first": "2015-12-18",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 19,
+      "sha256": {
+        "nmquan.json.gz": "970f78aafdd552e77f8ba7a8774fcea2505f8372550efbcadde89ba440d34352",
+        "dnse.json.gz": "2bf03833ee7fa33c51bad74998e7dad30d6e95bf2fecd845382605c6b76735ab",
+        "ohlcv.csv.gz": "3dd2e9227ab27b7b32bbb9bb12124ef6bb86bbde01f413c7c04f3b40e5d207bc",
+        "dnse.csv.gz": "a34799db97198a9ccaed72988226930a7e32d8298e91451c9dc69800d549964b",
+        "audit.json": "858fbaec7f595c52f949f88996226b5d3df39836c537e73c517f1f3603cc44b2",
+        "quarantine.json.gz": "0549b3301a8654d9b34d765b1f977beb2c3fe60d3e08ef27bf8202b5a36ba0e2"
+      }
+    },
+    "HPG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:04.633843+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/HPG.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=HPG&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4725,
+      "first": "2007-11-15",
+      "last": "2026-11-03",
+      "dnse_rows": 3650,
+      "dnse_first": "2012-03-26",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 201,
+      "sha256": {
+        "nmquan.json.gz": "7f3bc116e5cbce43e0677cc5c592e16259d1d55de7d5ca87372dcfecc04aff94",
+        "dnse.json.gz": "2d6110d713b01b2a0fd0ff167c8cb420f3bb7fe05acfbfc4429db2cc87e7806c",
+        "ohlcv.csv.gz": "70b62a4ee232d40e20e243934394a32e276d15ffa69d8fa03a571df44ff7cd9f",
+        "dnse.csv.gz": "982e7d3b17cbf5fbb96466d01d18c66dfe70bb3b4d2ce96281a873524b6a71f4",
+        "audit.json": "917285fc603d4147472978a4587664d9908d0a45baeba23570ea89b8600709f7",
+        "quarantine.json.gz": "cd59a72500b00bec5b928f89430cd68cd406d605facc92c0a3f6100c3427284f"
+      }
+    },
+    "HSG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:10.318104+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/HSG.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=HSG&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4467,
+      "first": "2008-12-05",
+      "last": "2026-11-03",
+      "dnse_rows": 3654,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 99,
+      "sha256": {
+        "nmquan.json.gz": "d789b78197cd14ce680c8d13ac350feaae5f7aaf7655f9586cd75bb7b8a20d1b",
+        "dnse.json.gz": "d21ef0f39f1aa80ab86e1543b70ff50f500374e641f0244617386d9c856350bc",
+        "ohlcv.csv.gz": "15084b1e94e25b0104a7ae7352e7da7d573c4a526965ff3939fa597d69ab45e2",
+        "dnse.csv.gz": "896500204c7b007270894ad2adee2a1144c65d31f588e8d8f301336ff5ae73c3",
+        "audit.json": "97f54b1186a23e938223e96584e2b9af36d7cfc7fa057f4bf100486c53f30755",
+        "quarantine.json.gz": "4eff76f8d1377a14065f2e799b816a6b5aca44a7ced8ff27b72874c47a1ec750"
+      }
+    },
+    "HT1": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:10.934063+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/HT1.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=HT1&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4727,
+      "first": "2007-11-13",
+      "last": "2026-11-03",
+      "dnse_rows": 3656,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 106,
+      "sha256": {
+        "nmquan.json.gz": "8e7f3a0cc13bcc497666a14d6ed4897aab36cdf7647ab136aca469bd63dc288b",
+        "dnse.json.gz": "c70b95b55221ef5e46b49d153cf4832bb09af76d3358d751cc675328d2f52b28",
+        "ohlcv.csv.gz": "0f11ff4d14c7a3a23b53965358bb0bddc97d9ffe441e1b602385c71c75d6a5f6",
+        "dnse.csv.gz": "d4d890d57880ea6533c2def81bb57afa5a643f7c3c55490da64e985940ecf407",
+        "audit.json": "ceee321fa1a27471521b369377d5cc65f68da8eef0b9b549b23b822472bef3cf",
+        "quarantine.json.gz": "4d80efc90cdd0eef5be1ddac7daa38178f306e047bc5a76a17195327bfc582e0"
+      }
+    },
+    "KBC": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:16.446641+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/KBC.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=KBC&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4698,
+      "first": "2007-12-18",
+      "last": "2026-11-03",
+      "dnse_rows": 3654,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 15,
+      "sha256": {
+        "nmquan.json.gz": "184ab3c4132833bf23db0ffbe6ad949f07367d1617755fc0f57854d280cd0e2b",
+        "dnse.json.gz": "9f3b26857d1c9e40daecd7b62c5248589591eaf64e2a3663887d616c251c786f",
+        "ohlcv.csv.gz": "f45d055878f189dfd068494228ee69c2fe9bdec35955abd0f05da66e698d4e74",
+        "dnse.csv.gz": "cfe1bc194b0be101546c20bcf5b250df80947186c5bd649c36ca434d01c63f33",
+        "audit.json": "8826791510502a3048d0e30cb7f1e0762a6a3059e2fa9e93bcd774b4137b463e",
+        "quarantine.json.gz": "cdc4aee2e89441dd97d3d07d9ec52b6a44773e2a227e5da53e2041bf7d791aa1"
+      }
+    },
+    "KDC": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:17.034338+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/KDC.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=KDC&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 5191,
+      "first": "2006-01-03",
+      "last": "2026-11-03",
+      "dnse_rows": 3654,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 14,
+      "sha256": {
+        "nmquan.json.gz": "7e28b86950d58bb88eee49c330604c861b06ae9bd954b82089d6135aec28d9fe",
+        "dnse.json.gz": "7e3f8cd7b2b43a3a37c4bfdd938954688f86a0ddbdbec691b0291077d10910ac",
+        "ohlcv.csv.gz": "b0061f0e0a0d7dc9e74f2b9a4480dbb9a6ea8c69e2a80ad96478e127b8e7950c",
+        "dnse.csv.gz": "8ae050ab16029167cf3ee2986e5391de2eb6bec7b2b10cf1f5fa92c60baaf39e",
+        "audit.json": "16179aeac296dcc324d34d56317edd5fc0e342253b7ae795cd9a49ee03aee0ae",
+        "quarantine.json.gz": "469dbc90b4587a32aee87211204bc03cd9bf2a1af8a972930de12d11c1178019"
+      }
+    },
+    "KDH": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:22.441194+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/KDH.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=KDH&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4177,
+      "first": "2010-02-01",
+      "last": "2026-11-03",
+      "dnse_rows": 3653,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 88,
+      "sha256": {
+        "nmquan.json.gz": "23e2a58d7887d65d795119a8a3c5fa756c2a52ca744d32a244ef7ac41f2bded2",
+        "dnse.json.gz": "0a5a4aee900ec8d9ee22a57f84326d507bd9c0ee7cd81b2f083429a6a9d568be",
+        "ohlcv.csv.gz": "aec1a1fd004d90d13df8559c6df12fcd2c6e0a0df1bdef57b045e3a73e87f5e0",
+        "dnse.csv.gz": "1f0f2a7a88ed7f2a773d5f09df809c8e63c1dd5ced925c246ed92e6b0c807974",
+        "audit.json": "a3a8b05403cfd8536125cf111c8adc710808ae68ed790f5a6f133142ea499f43",
+        "quarantine.json.gz": "c21e01657dfe8f1eae74a93ec9c23a4bf53907844009924063a465164d94a29e"
+      }
+    },
+    "KOS": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:22.915731+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/KOS.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=KOS&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2216,
+      "first": "2017-12-08",
+      "last": "2026-11-03",
+      "dnse_rows": 2220,
+      "dnse_first": "2017-12-08",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 15,
+      "sha256": {
+        "nmquan.json.gz": "b8b2ddb5b1230f6f0da70f2b348f62696046c340c262a75491b6c7900abbb9ee",
+        "dnse.json.gz": "bccb9a88f0f0bd4d6c50eb887df0a3fce3a6d9b41f2e2f8f117bf52592e62218",
+        "ohlcv.csv.gz": "f1c11cb082e933cba347b2271be9d53c368b6bf9447acef5db284b1ca5ad986e",
+        "dnse.csv.gz": "b97c771cf4b2f5e9ca0acfd5912f0cb27c579f3065376a5b751253c655543bcb",
+        "audit.json": "329519b3a6f211b07b030832bff17fbeb086d9740911f26f45a88d80de06776a",
+        "quarantine.json.gz": "fe73794a3d2b29ec33d8ea2bb88e5edc730145f497533473fd972e54cc62262a"
+      }
+    },
+    "LPB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:28.114506+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/LPB.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=LPB&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2257,
+      "first": "2017-10-05",
+      "last": "2026-11-03",
+      "dnse_rows": 2263,
+      "dnse_first": "2017-10-05",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 92,
+      "sha256": {
+        "nmquan.json.gz": "bcb3135c03bb34a02a1a5321d34d32f5e55f587f1d0da3609cb39876582e4dad",
+        "dnse.json.gz": "de1a96076610a473e9f451114bd4e9e7c2bb004b97c9e83de3119a90c1e2060e",
+        "ohlcv.csv.gz": "c90de5d0527ddd7156e618ab5d3fe15abe19979be74780007f2ce02ed5c3b36d",
+        "dnse.csv.gz": "f01e36d94d1d99fe3eb1babab74bf48b708db0105113e8e262ae017c4d6704e3",
+        "audit.json": "ecbd6c6bd534ac0fbca554ec711e0e931319a6875bb8ab7da4d9a6a2b46cdc33",
+        "quarantine.json.gz": "23f1185229d14cee7abf81e06042643751bafe0148d41d30a847c376e2304cf4"
+      }
+    },
+    "MBB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:28.950873+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/MBB.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=MBB&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 3743,
+      "first": "2011-11-01",
+      "last": "2026-11-03",
+      "dnse_rows": 3655,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 185,
+      "sha256": {
+        "nmquan.json.gz": "25c472d254132ce84f70d282b9b7a1b3e1c53704f89907c07b922cb5a47fca5e",
+        "dnse.json.gz": "af857d556ee9ffc6b2403f70429dca6fa4059f01da59bebb1623dd7c38fe8e24",
+        "ohlcv.csv.gz": "d17bf800264aa3d96763b349e12b9f67259a64fafda96c393a5512864ab74ea5",
+        "dnse.csv.gz": "b4516b0bbcb9d28b427bb43319af31d94bccd516e38fcdb3554f426f67536daf",
+        "audit.json": "777a6436c186067745e832420648fcc8ddf5b3f60801d0a636196fd9af39676a",
+        "quarantine.json.gz": "e1c32f0655513b6cd3ab8b222faad2081cf5db6909457ae92f917b601301e653"
+      }
+    },
+    "MCH": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:33.831387+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/MCH.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=MCH&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2448,
+      "first": "2017-01-05",
+      "last": "2026-11-03",
+      "dnse_rows": 2440,
+      "dnse_first": "2017-01-05",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 27,
+      "sha256": {
+        "nmquan.json.gz": "040994c65caa50c5d7805ed540aa263ea635148b376797da1a55bd40c7ce6417",
+        "dnse.json.gz": "2824a59b79172656980c3aa7c00a41b09bde713c49762b05eb7f41e3eb7de190",
+        "ohlcv.csv.gz": "d03b8d8d03b8a128940c99db150b7b3b0f2c1695089ad2470c2f0133fce2453c",
+        "dnse.csv.gz": "e12a7b51d279432057c2098133439ae18dd85d3ecaa1fcda682efe5bb02f7732",
+        "audit.json": "ed612be84d6f9c5f67d439aaebc9a7caa6ea514ae6f5b964fe1ecb1db33f5fdf",
+        "quarantine.json.gz": "647b7dec761d603faa3af6f3d8eed94ee7f7b1fb8401ecd4b96035c124053033"
+      }
+    },
+    "MSB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:34.444467+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/MSB.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=MSB&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 1460,
+      "first": "2020-12-23",
+      "last": "2026-11-03",
+      "dnse_rows": 1467,
+      "dnse_first": "2020-12-23",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 19,
+      "sha256": {
+        "nmquan.json.gz": "ac5ff34a185e07c6057b466ddd6702a2071f35e05dea4478fe1f7e3334429238",
+        "dnse.json.gz": "5156ca91e54eb5ab1807d7c3718f6ee88863765e2b9b7c7f6fb3fcee916a5201",
+        "ohlcv.csv.gz": "1a7a3415474669f39a542ff040e1bb161a55168f74ac3a9434fcb1d9ff784046",
+        "dnse.csv.gz": "849b0c1a78b79361987b35678a4428e727da5246476643056885ec06f29441d1",
+        "audit.json": "428e0665fcf9cc1f0a89ba9d393ce7ea0d62c78d105ecbd089e53823a9a66916",
+        "quarantine.json.gz": "ddc1c3a2a37f07d0235bc875b634257ee79e4b77fc372bf65957afd8a5d37dd4"
+      }
+    },
+    "MSN": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:39.829401+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/MSN.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=MSN&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4238,
+      "first": "2009-11-05",
+      "last": "2026-11-03",
+      "dnse_rows": 3654,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 27,
+      "sha256": {
+        "nmquan.json.gz": "b198184c0ba94a35e3434071537cc448b90e4a1174301cc37925b5ca9c3a3a71",
+        "dnse.json.gz": "8c0a32e415d505a94918c7f722b133e8e88063cfd457a14a0798ed757def1c31",
+        "ohlcv.csv.gz": "9a15a337d8f210250aea8bb0c331a9ab26d7ed2b0a771e00423637127c18e99b",
+        "dnse.csv.gz": "6ccaa80f840a7d39af42b11afd8263fa42cf9112abb9d0a6809af1c14e2c254d",
+        "audit.json": "86ca04744cdc53b897c0c4727e7d602f0a55977d6e9aaf5877c70b0122d204d8",
+        "quarantine.json.gz": "dff9b623131ea6c3588e361700e521881c1e7ba4c281214b89ca77a7f25f2367"
+      }
+    },
+    "MWG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:40.416498+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/MWG.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=MWG&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 3073,
+      "first": "2014-07-14",
+      "last": "2026-11-03",
+      "dnse_rows": 3078,
+      "dnse_first": "2014-07-14",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 15,
+      "sha256": {
+        "nmquan.json.gz": "7f613bbed0208059d680d19e6ae9723561e5e3f714c48d228c208078e2300f8b",
+        "dnse.json.gz": "ee3f28c2dc96344d2c4dd02cb829849a35c5323ea5a4a71e593d58c94b855e20",
+        "ohlcv.csv.gz": "8c056730e5296c95f723ea503b4abc1bcb47730c6618d5a354b94c727e959e29",
+        "dnse.csv.gz": "1b377af565e2067abb3692d353d9a96727c7fdce0ba5d2ab854946835b10961b",
+        "audit.json": "c57143b9d7a3fd746c9ce626936354aa797376bbf62f149760ccfbfadbb8c34e",
+        "quarantine.json.gz": "8b30cca2e9dae1c54920a95d8dd48f8baf28f0f6328f6679febceed11d9c15ac"
+      }
+    },
+    "NAB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:45.815064+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/NAB.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=NAB&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 1507,
+      "first": "2020-10-09",
+      "last": "2026-11-03",
+      "dnse_rows": 1513,
+      "dnse_first": "2020-10-09",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 25,
+      "sha256": {
+        "nmquan.json.gz": "701e03e370c97dc11eab08337472845f1421784c7794316463c409cfc6a435fe",
+        "dnse.json.gz": "7bf88bad713ceab4f99130b6f872f4dbe6d8330e759a8e6a1645796d10e40773",
+        "ohlcv.csv.gz": "00b3d8c41f9a50cb95ab26139dc29e16e00c1dec01bff83bdbdac08ddfbc7c08",
+        "dnse.csv.gz": "78f1a951b6e3d1a60b73ab8a23b0cbce497a84e52390c77b2deff22fb1dc2269",
+        "audit.json": "97b66f2a28cbc725737261fceb3cb625e8a5c26787c62c27054bfaaf19728881",
+        "quarantine.json.gz": "9c1f730f2c675908612d662a0d08e8911f6470bd5e3f49380e3cc62bfdcaf8a0"
+      }
+    },
+    "NKG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:46.410995+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/NKG.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=NKG&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 3939,
+      "first": "2011-01-14",
+      "last": "2026-11-03",
+      "dnse_rows": 3654,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 101,
+      "sha256": {
+        "nmquan.json.gz": "2f7d446c1262823d1b9d1eee091bfbc9fdf25384f2536f0df10be20f3898896a",
+        "dnse.json.gz": "0605707e2d242c4329eb6c8634bd6e650deaad44377062bb81e5b6227ebbbef7",
+        "ohlcv.csv.gz": "a01fe5dac902bf7cc1f9e454400afc9288302c2ca40cfe255bca2899efaadb8f",
+        "dnse.csv.gz": "2e71574f51de4c1288b63a5ce2b86a68fcff2a2f7f62cfab296ebac376fe16f1",
+        "audit.json": "07039e0ce1f7437aa576c86f2b1caa01157a93de902d2fb80e823e1b3627eef1",
+        "quarantine.json.gz": "1a978f7551b5d9654624758ab997c45490fd0085e12555fcbcc91bc5762a0e50"
+      }
+    },
+    "NLG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:51.931959+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/NLG.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=NLG&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 3386,
+      "first": "2013-04-08",
+      "last": "2026-11-03",
+      "dnse_rows": 3391,
+      "dnse_first": "2013-04-08",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 32,
+      "sha256": {
+        "nmquan.json.gz": "93c043ef52573ebcd14b28659d74ee018b6be81a4fbefb2d60a5e32e1f8d2b17",
+        "dnse.json.gz": "6ef2013ee1e2c08311acae278cc321567602e64a539ae1c84fe5956cc8426a90",
+        "ohlcv.csv.gz": "dc566beb45a7923c375e4aef2d58535bf41bb6323e91c80a79f8a7b83f4921e0",
+        "dnse.csv.gz": "ecdc4294d35ad114ba9c119b413278243cd275013a83fe3f0b1a3eda534f8431",
+        "audit.json": "358916b95b0f0f61034735e3600b06fb7ab2945b581ffb4b21e115a8e52f96ce",
+        "quarantine.json.gz": "a233f46d08a2faf02c50e36562761be2c91bbeb25b756fd079f4160e3f05898c"
+      }
+    },
+    "NT2": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:52.510477+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/NT2.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=NT2&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4174,
+      "first": "2010-01-22",
+      "last": "2026-11-03",
+      "dnse_rows": 3563,
+      "dnse_first": "2012-03-19",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 256,
+      "sha256": {
+        "nmquan.json.gz": "caa4fb2f54a37eaf09dbcccb35adce0fce27d1885b3066c8eac65714e3ed73ec",
+        "dnse.json.gz": "32b0660d943cbbea45c36072c3f6741c883d93d6d7e195edd19db8c27cdb460f",
+        "ohlcv.csv.gz": "6c934a648e76642c712a0223d6ceb996568d040162f34efe558398636b357eac",
+        "dnse.csv.gz": "a17343788b203ae49aa6995821dc698ec04e52d25e971023462e122d6d8d4de5",
+        "audit.json": "0e508b5924735b4faa49f5f7754205e380b7a1209547d97416228f7c3ab47661",
+        "quarantine.json.gz": "00e6928387132166b307112addfcbeedac0de82f246154debacfa931825aa95a"
+      }
+    },
+    "NVL": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:58.439254+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/NVL.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=NVL&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2456,
+      "first": "2016-12-28",
+      "last": "2026-11-03",
+      "dnse_rows": 2462,
+      "dnse_first": "2016-12-28",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 23,
+      "sha256": {
+        "nmquan.json.gz": "74c03c62158562ee4a72440a96176bfc209e0ef8b4c52bf8867f83c875e7e08a",
+        "dnse.json.gz": "d4622402bf04f8199e13a08cf074abf3307bfe64f52bf2cdb81320772c868ea9",
+        "ohlcv.csv.gz": "e7b1fc6a506efc5a9112875c89800d9f7c162a2ab02add2dcbfb21723ed4d46f",
+        "dnse.csv.gz": "4d2b390dd1f12ca4fa4a49fb32b62765c1161cfb61e891e6155db91eba97a045",
+        "audit.json": "8185b98934422e36a91c60e9ddb26f7376538753522858bf3a65caa7eac507f7",
+        "quarantine.json.gz": "9b88aca423b48cd503759e2428bccc2ee7e0c3be3be52416afed9146587c8df1"
+      }
+    },
+    "OCB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:47:58.306693+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/OCB.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=OCB&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 1435,
+      "first": "2021-01-28",
+      "last": "2026-11-03",
+      "dnse_rows": 1442,
+      "dnse_first": "2021-01-28",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 24,
+      "sha256": {
+        "nmquan.json.gz": "1cba928769acf3d9fd3dfa728aca545e33f304d40e56561cb5e8b807e7993265",
+        "dnse.json.gz": "6f69d417d4061dc02046feb44c520c4043a029a519a3c6a1916ec96336751a7d",
+        "ohlcv.csv.gz": "884bb55319181157a1b094d3eda48645896118bcd57cf96527dc598277c810af",
+        "dnse.csv.gz": "0749da66a3936d794bcd263178b8e9175dc8b7897187ac63f5be51fe3fbc372b",
+        "audit.json": "26d328b4e8494cda65e96cb39551a2246a7f1287e7466931e33192972f040f0c",
+        "quarantine.json.gz": "219c8e1250a41d57fae3a0f1dfc89bab532f9573b764ffb041f69b02bca5d9ae"
+      }
+    },
+    "PAN": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:48:05.141563+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/PAN.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=PAN&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4930,
+      "first": "2006-12-22",
+      "last": "2026-11-03",
+      "dnse_rows": 3648,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 18,
+      "sha256": {
+        "nmquan.json.gz": "1d0b6feaae16bd8d715bf57b34bb597230dcf54324a37b3d37674ce94229b859",
+        "dnse.json.gz": "4675a254a84e759a620f3e60b19501df16d7af2a383bed3a5ed9709cad708400",
+        "ohlcv.csv.gz": "3a14f75c69bd599037d48bf1f6a7558cfb3d85bb26f457d7a43db9f66d21e475",
+        "dnse.csv.gz": "fe6b86a176231639a76783243741e1eb206edd9fa123acb5d8cf6447113a1467",
+        "audit.json": "242f16d006f98384bb0a5a7b6b582300707b87a9995cffb8ec6142e8d98fd7ed",
+        "quarantine.json.gz": "b31d0f296c748dfd1feba9c9064eca366b755138b459f7105aa61584c520fcb0"
+      }
+    },
+    "PC1": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:48:04.367159+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/PC1.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=PC1&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2486,
+      "first": "2016-11-16",
+      "last": "2026-11-03",
+      "dnse_rows": 2492,
+      "dnse_first": "2016-11-16",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 21,
+      "sha256": {
+        "nmquan.json.gz": "ac1cd6d204f19f2ae435207600fac9dac549ef5f40bdb866aea5ad89a3275dc9",
+        "dnse.json.gz": "5dffd2ac268f69754ff4e750af7f623e6029b2b7f2e8ec87723efb4ee059e38c",
+        "ohlcv.csv.gz": "0a3ec7b765fe5bca3856b61641159310b3b515181038b44f68d4301fd5458f60",
+        "dnse.csv.gz": "716330e592338dcd0960cd914ecafe57f939008059a82055d0048800a18e38a5",
+        "audit.json": "40213ea7eb363b01a0f29a1470abef24adecdc8168f362f7c6c07b3f597eb963",
+        "quarantine.json.gz": "83470ae5f8161cd3febe8867a4335c9b9eff191cb48e000e98d7032893947935"
+      }
+    },
+    "PDR": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:48:10.738739+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/PDR.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=PDR&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4056,
+      "first": "2010-07-30",
+      "last": "2026-11-03",
+      "dnse_rows": 3655,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 60,
+      "sha256": {
+        "nmquan.json.gz": "6003371432a140d064fad6ded9e77a6a04847b102153c3f8899018027caf7073",
+        "dnse.json.gz": "1ebbf1156e511678ab13db5bd1c37ee5951b17956913c17ac5ddacd085894b1b",
+        "ohlcv.csv.gz": "6a882ed2875af1c579d2a3ec6605934f4fd3a8ef9b72ac8c18582092a471678d",
+        "dnse.csv.gz": "fa4cc75d0c502cb484a846df74e43a1f44997d75c2765f2c75cebd6a55b2d95a",
+        "audit.json": "19f08e042ecd644e6d2067dd71507ba83f3a1de087ebb2e1c8091dcf298c3c5d",
+        "quarantine.json.gz": "5c1a7c65308ab4213426d8a1d5a5e4e0fc9b1bb3eb11284c22b083f1d53c47d2"
+      }
+    },
+    "PHR": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:48:11.227573+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/PHR.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=PHR&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4294,
+      "first": "2009-08-18",
+      "last": "2026-11-03",
+      "dnse_rows": 3655,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 17,
+      "sha256": {
+        "nmquan.json.gz": "b72a966a7ee84d0c387b63da8cc363bd25c36773ce34e741a109caec518fca09",
+        "dnse.json.gz": "27cd0b46a9c29e5b76b51399a035057f33a32572ca5536873e6c723203d693f5",
+        "ohlcv.csv.gz": "2e6c5f67ee4b2fa56b937b211c095b2536c345abbb29f86c7a08c2cdee11b6b6",
+        "dnse.csv.gz": "af6912aa15d6389c0a1a6223231914190c2235fba406004bc029997d5c80f4f2",
+        "audit.json": "4f09bb21f49cbe4b35018f2afd5bd976ef4d4d05663b73a4735390cb73d7f708",
+        "quarantine.json.gz": "ab6f21bced70c14dcdcb5f85dbefe1e56c613b4cc02673527c58f00c51800eb1"
+      }
+    },
+    "PLX": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:48:16.514687+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/PLX.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=PLX&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2381,
+      "first": "2017-04-21",
+      "last": "2026-11-03",
+      "dnse_rows": 2387,
+      "dnse_first": "2017-04-21",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 17,
+      "sha256": {
+        "nmquan.json.gz": "7e8ee7a56c7e99db8a1e531d9b069a02b62d2ade89c1005c818bf5320e83dc79",
+        "dnse.json.gz": "7e3c70dce9c2f81f4efb9456d8068abec2f220ed37477535d0ccb3157e92cc68",
+        "ohlcv.csv.gz": "b543e2af8524eda0f872c954013f28b2a68f004b8ceede690357f48151589fdd",
+        "dnse.csv.gz": "60028dc414e612e4f0818c4a2d71bfbd9b31dff3140b461b8d3c5e073a76f7ca",
+        "audit.json": "7894b2c1ca1427b03fa26d36ea7884c9bb503a001c7431e84fa683e02d5ce560",
+        "quarantine.json.gz": "feffca6740542bd647010a539dfc64f3720a92fe90c8fad08150fab47ecec64d"
+      }
+    },
+    "PNJ": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:48:17.446315+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/PNJ.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=PNJ&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4397,
+      "first": "2009-03-23",
+      "last": "2026-11-03",
+      "dnse_rows": 3654,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 20,
+      "sha256": {
+        "nmquan.json.gz": "684cf4b64da7cec5ab191d321a639217a571713eeb2d7296f65909181d9de3c0",
+        "dnse.json.gz": "ef8859ae78465ef2609b0288d2ae4d230c26d44192b532aac634d6280e097ede",
+        "ohlcv.csv.gz": "9ca8c8ecf72dc4b18d58982c853e4cfc54fe02b66ad07660276a265443eea9c5",
+        "dnse.csv.gz": "f4477e86ef91c37bf186001e3837cfbc67bcd6c9df135ca8cf39bea52066d7bf",
+        "audit.json": "549d452dff035e67ad9d9bce23b7c7cd9f579a629d51315dc1c3690920751c84",
+        "quarantine.json.gz": "801820d12aacb1fa6bd8a54a73e73f3795deafd4931c4d104218617157df9a78"
+      }
+    },
+    "POW": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:48:22.439482+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/POW.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=POW&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2156,
+      "first": "2018-03-06",
+      "last": "2026-11-03",
+      "dnse_rows": 2162,
+      "dnse_first": "2018-03-06",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 21,
+      "sha256": {
+        "nmquan.json.gz": "c2e2ef041c69393c6246c2c2aa81efa70ffd70059208a102821f7f1482506879",
+        "dnse.json.gz": "3d55503dcdb3f62c95809742055bc60622c7aa5a5e8dc35db284bc86994844fa",
+        "ohlcv.csv.gz": "aad72c327a41ea94d5e07399b00347a54cc8ae7e0c6bd50eb5699eb34ee63476",
+        "dnse.csv.gz": "3468e9b73a37ea3af726b616840041fc3c7d50e3005cc3c6a7fa947362585e33",
+        "audit.json": "c056fdf56d46ffbcbc42447af30441dd5d5e9f66d247541421dab4ee1ec3d46b",
+        "quarantine.json.gz": "b43de290a95b75435906c1646a06c5462f52fa9364b473e8f4096d93a85d510b"
+      }
+    },
+    "PVD": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:48:23.540980+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/PVD.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=PVD&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4960,
+      "first": "2006-12-05",
+      "last": "2026-11-03",
+      "dnse_rows": 3653,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 19,
+      "sha256": {
+        "nmquan.json.gz": "c34400cada82eac4f460bac4721ddc0b63b6230da1693c327ef2f012a9c3f9a2",
+        "dnse.json.gz": "054c6fbffd512e19c066ebdccf245c32c1f670d7f2000b85852ca536248a16be",
+        "ohlcv.csv.gz": "db645a4f390076010ad473379e56d63dd152ea7b442458ed56272125884f5a22",
+        "dnse.csv.gz": "45b205b3bbfa0772519fb120b95f147c39d9874eed5c47004d438cd3c709c4d0",
+        "audit.json": "88b62d2d71ca4e66cfd26385f6f969b83813c36890f090b8090235a07fd60d5d",
+        "quarantine.json.gz": "2cb7342af70e5f7b7ae6fce4cc4b51d88625114c560e08aa85ed5a7df45d25fa"
+      }
+    },
+    "PVT": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:48:28.706253+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/PVT.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=PVT&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4708,
+      "first": "2007-12-10",
+      "last": "2026-11-03",
+      "dnse_rows": 3655,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 69,
+      "sha256": {
+        "nmquan.json.gz": "f17f71192aa9878eafa956b5ff7671dd7b389d02f6b45ab2284565590ed2ab3c",
+        "dnse.json.gz": "ab8833ce09eca73fd79a7bd5322a09c5c99fd9571e98dee84fbd3ad6dc516ef7",
+        "ohlcv.csv.gz": "849df80ae032436b42f698264473a50bc6c29f32acd9ad5db9ce0be86bd1e177",
+        "dnse.csv.gz": "125f9ca8eaf88ed1907538adb173e65df3d83edce546c7e7ed6ef19ec8664d54",
+        "audit.json": "701063aef1a21d07822020085df5e4110894620c36c5e838bf1ac66682b5aed0",
+        "quarantine.json.gz": "011e10bf38884983f6833c6105dd003b725a70b26d4be9c44422b521cc6ab9ca"
+      }
+    },
+    "REE": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:48:29.757108+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/REE.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=REE&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 5191,
+      "first": "2006-01-03",
+      "last": "2026-11-03",
+      "dnse_rows": 3656,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 25,
+      "sha256": {
+        "nmquan.json.gz": "4fb6948d79bccb27d7b53b762d7d66dc21910750655f3839ae5821cc8a372a11",
+        "dnse.json.gz": "e4a0fb0ed8e144f95cbd4e28b1654d63a1dede744c4cfb61a24ee5329ac7c743",
+        "ohlcv.csv.gz": "7ee33040247fefa4973de699aaf8567567e73bd31ca69cd27f840887f8e39f68",
+        "dnse.csv.gz": "e07e9c72cb9317bf4587e03627821868ed03790dad1ff5455c901f9aba06cd9d",
+        "audit.json": "ff75575f1e16b2ede79d70c09adc1d16c7195f387b93fa3b0e9075e4ba56a760",
+        "quarantine.json.gz": "0fadca7dd1545ce22ff00499152437984134ccc9b4b8d2c23182033adc0e439d"
+      }
+    },
+    "SAB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:48:34.335557+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/SAB.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=SAB&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2472,
+      "first": "2016-12-06",
+      "last": "2026-11-03",
+      "dnse_rows": 2479,
+      "dnse_first": "2016-12-06",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 17,
+      "sha256": {
+        "nmquan.json.gz": "307692e6ef4a5d04526b8b110110068f562b479237ceb343ea9e55686354ede6",
+        "dnse.json.gz": "a5e2c9fc29c6936ed4322e006ba7842987e65fb1e948f5bcc004ddf8f3a88bd7",
+        "ohlcv.csv.gz": "6ace4260c6e3f924cf89e7333da33c7379ce0d0e70fc2ef1b73369714b7895f1",
+        "dnse.csv.gz": "d09b7757f8d806da8e3b6b8f9ce77a6e1d00ecfb65842175effbbf7d62720382",
+        "audit.json": "a412e7b28637d027ca12517a811ff39017e6d03b8df2c828d7e81bae7bed7298",
+        "quarantine.json.gz": "4201d8ec74081b97d9f3b0f50e2c4e400f0351cc1236977523c112a83c832a19"
+      }
+    },
+    "SBT": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:48:36.258047+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/SBT.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=SBT&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4661,
+      "first": "2008-02-25",
+      "last": "2026-11-03",
+      "dnse_rows": 3656,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 25,
+      "sha256": {
+        "nmquan.json.gz": "1591a5ca63de6bbe8285cf7f32de49e8fa8a77fd2bf142c60c768dda2fe225e3",
+        "dnse.json.gz": "02d5b0e5c00a4588857cb5d9dffbdcbf450fbdf5c3b596042500c173b451d178",
+        "ohlcv.csv.gz": "cab29238e486b027198bb783a7350c9ac4f5829ebf1bc9559dca0faa21b4d557",
+        "dnse.csv.gz": "1b74bf062c1093f2d3aaf2215993415f385c350ccbfe8e6e015f676b4d21182c",
+        "audit.json": "23980d7b2f5313f81f30c163a38d02278c3d13c7a5588f47f7fd7570ec7bb595",
+        "quarantine.json.gz": "57e0ab27ce75951c6c53d368d1ce83a739aa84792db23649e329e9d8f8331387"
+      }
+    },
+    "SHB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:48:40.452612+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/SHB.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=SHB&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4377,
+      "first": "2009-04-20",
+      "last": "2026-11-03",
+      "dnse_rows": 3620,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 460,
+      "sha256": {
+        "nmquan.json.gz": "8ada822f152b3b19135fdcfc3da97516eace0d3b0cfc385259d15cce0cec0ed6",
+        "dnse.json.gz": "ee78bea25cb43094da43c89f7fb125d656ddd01ab8b70dd745c75b464c174afa",
+        "ohlcv.csv.gz": "61328135fd4c551da17bc7f9a116accdcc32221a08c037b4116bc5b4dd406200",
+        "dnse.csv.gz": "0ca1cfd523e5dc3df837c7e7bfdf27a91c4f33e4d04e2e6367051d5c228a9b94",
+        "audit.json": "36489dc88cd4a101030f08d02ee519d9ab2276ff0d201364218501be2e45f849",
+        "quarantine.json.gz": "3422484d8864c54ccb63facba59dfb8664a6c8df8b1f9812c6d2b646e7c93d4b"
+      }
+    },
+    "SIP": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:48:41.723674+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/SIP.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=SIP&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 1848,
+      "first": "2019-06-06",
+      "last": "2026-11-03",
+      "dnse_rows": 1848,
+      "dnse_first": "2019-06-06",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 36,
+      "sha256": {
+        "nmquan.json.gz": "70d9bf7f61882ad85316358b7037af565eb95266837dbf289e5e8514a62529b0",
+        "dnse.json.gz": "8ee194f0f9e3ab47f87d64b6606edea60ff605b13bb1b66f5477a3b399ed21a0",
+        "ohlcv.csv.gz": "0b8152cfed43304944ac97e87f83e5757d9cc1520ed537ae8f334b995ae1963e",
+        "dnse.csv.gz": "bd7e5fd789d1741f75d3edba772ff3a885200e84443a884e45f1cdf7a22effb7",
+        "audit.json": "3af27eb948716c130bb6887707c6dd53872a5d972220671b4e8937548acd1cf2",
+        "quarantine.json.gz": "663b83f00d99dcae7b69f659597b4645c7b56176b9a50ce90eb013613677e2a6"
+      }
+    },
+    "SJS": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:48:46.420815+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/SJS.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=SJS&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 5067,
+      "first": "2006-07-06",
+      "last": "2026-11-03",
+      "dnse_rows": 3655,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 33,
+      "sha256": {
+        "nmquan.json.gz": "a1268eaf26d230129b824a446da40505c7bc79849c70a886785e1c535ec10aee",
+        "dnse.json.gz": "f13c5ff7f0d00a839221f8db650c8a7bf99e2d8925f1060893212def61c8ee8f",
+        "ohlcv.csv.gz": "99d5b9dc73cdfef5d0504726ee3883138b24f1c759710814742668169a8389f7",
+        "dnse.csv.gz": "f05cfdeb814e0484b154dd8e124560fc7ad005a269487258d11e5b7c2739c2ed",
+        "audit.json": "f61394526f06451f38f277134f34e709509035660025ecec899f6287be345b53",
+        "quarantine.json.gz": "dd8ec53dd3ebf79c398d258fec9571a59410d27c3c31934a034c49a7c90f267c"
+      }
+    },
+    "SSB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:48:47.647454+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/SSB.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=SSB&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 1401,
+      "first": "2021-03-24",
+      "last": "2026-11-03",
+      "dnse_rows": 1408,
+      "dnse_first": "2021-03-24",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 13,
+      "sha256": {
+        "nmquan.json.gz": "555167857af45afa7e069a321dfd69d91edb51280689faeb3cceaf7420d6ec7e",
+        "dnse.json.gz": "2b01af270c62d5288f6856f7b07b5028f60e699b69c955310567fb5c28df7e44",
+        "ohlcv.csv.gz": "d3d43e8c5df3edad8d8440ba4ef895810e099db9ef9315e66db6e0963795b912",
+        "dnse.csv.gz": "c3cfe0182a7c816c2fb42f78e1f77093449f6cbc8e67b295935e3a9b7058a50a",
+        "audit.json": "e40eeae6fc4e9ae111a09b6555898b3ee8b2d8cd2bfd61d8c03d9c40e8c805a5",
+        "quarantine.json.gz": "ee08469f88d70e1159c6faa2164b02559cadc950b2c933c266914159b3c4798e"
+      }
+    },
+    "SSI": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:48:52.439482+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/SSI.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=SSI&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4942,
+      "first": "2006-12-15",
+      "last": "2026-11-03",
+      "dnse_rows": 3655,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 59,
+      "sha256": {
+        "nmquan.json.gz": "53441ce5bbd29476e3331f325820be585fc353c0559470ff07d3eb46e71838a8",
+        "dnse.json.gz": "fda3d40eaec78f96d5b0cb4bef6112c2467d03e1507247227018bd903262b4ab",
+        "ohlcv.csv.gz": "f429d1f90346e5ce14c95c2e7181c78eab847ae50ade5f47a8e333236ca87ea3",
+        "dnse.csv.gz": "0e4a028018532882208e690d4a051f56fce4f1bf491c8862cdfca372afdf114f",
+        "audit.json": "a8e4fdf29836625b26957e4e568a05ceb9af5a5f2e5677489893b76b19c30be4",
+        "quarantine.json.gz": "6c0f4eb5a0ada5c11846524c0647f7421d56540b41aadaeb2da26a48e7201983"
+      }
+    },
+    "STB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:48:54.348756+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/STB.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=STB&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 5063,
+      "first": "2006-07-12",
+      "last": "2026-11-03",
+      "dnse_rows": 3655,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 21,
+      "sha256": {
+        "nmquan.json.gz": "2f9f0d8a947becfa8290ca1c3d80c2e2f15bf1537dd43762d018aaa28f0697b6",
+        "dnse.json.gz": "a8d46e398ac8a75da16f5c017422bed291f1487a834ae83ff55e74ceb794c402",
+        "ohlcv.csv.gz": "12fd2bdda70af0867037491587ba2a29c3a4d3d01489a163fe5a638db2f90777",
+        "dnse.csv.gz": "ac21e55e78b4c27625570bb38dce4deddd11e6ef1f05938a1d4e161cae9a3003",
+        "audit.json": "dffa0f6994c76ae12113d43908fdb34fac8712db4cf2b924e4efeeac428878cc",
+        "quarantine.json.gz": "ad01f4b50d7cbc737d6b738b935f197c3e9f4ea18c6e98d4a084ee1dbc705610"
+      }
+    },
+    "TAL": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:48:57.675977+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/TAL.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=TAL&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 692,
+      "first": "2024-01-09",
+      "last": "2026-11-03",
+      "dnse_rows": 697,
+      "dnse_first": "2024-01-09",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 2,
+      "sha256": {
+        "nmquan.json.gz": "1b19ab875fbaf48c030e0c398dd2e2372f1bcf4c9c5f0282c379c0019c3f2ccb",
+        "dnse.json.gz": "9cc6ac78f33668968613d24bfef45027162db1f12ebe2797d310caed3baef1bf",
+        "ohlcv.csv.gz": "52bdbad8facc34ab0a609b9c5a1a95c4c8c5d5b4c13a38b5741703f2fedaf0d8",
+        "dnse.csv.gz": "6f5c827219f8eb042af4420e4c385ba9e47104c09b515e6a9e860fc48e45ed54",
+        "audit.json": "e6cc2f7b466aa21b2bc605de8fde4c83181c9c5b3787796879a4a0dd8a057320",
+        "quarantine.json.gz": "fcba7b55aa357cd76318591e50b2709f8baca42efb9f03b82f89d85fdb7456ab"
+      }
+    },
+    "TCB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:00.039524+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/TCB.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=TCB&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2104,
+      "first": "2018-06-04",
+      "last": "2026-11-03",
+      "dnse_rows": 2110,
+      "dnse_first": "2018-06-04",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 16,
+      "sha256": {
+        "nmquan.json.gz": "fd5675fbd240aaa4f444069a985fc3dd809ed819e1027e6c5e997fe463671bc7",
+        "dnse.json.gz": "79278ba17c2a31fa5bae03ce2b794139d978bc778825da717b5941e389574cf4",
+        "ohlcv.csv.gz": "878a204c5d7b332b0758acc2ad57cbb564224648ec595d105164be315e7359ea",
+        "dnse.csv.gz": "f3745a522e867c3a763e08ef91afa3f96a3d34ac1724447a6abc79fca68fad40",
+        "audit.json": "84367cdd21edc4250639332cafe144926edbdc009b208f83abce80882711d7f5",
+        "quarantine.json.gz": "b217a6b7dcbbd033fe0df7979b5df0bab2ab86c9b43410716de1d9e1ba8ef3ff"
+      }
+    },
+    "TCH": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:03.521068+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/TCH.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=TCH&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2516,
+      "first": "2016-10-05",
+      "last": "2026-11-03",
+      "dnse_rows": 2520,
+      "dnse_first": "2016-10-05",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 15,
+      "sha256": {
+        "nmquan.json.gz": "9a8c224283809c2f10cde1e494718ba3934dff13f4e0ae70f75e1f73a5458004",
+        "dnse.json.gz": "79ef038db8a2787bc20f8ec58fabda1f2d1ae532b74dd13d46593c33892ae364",
+        "ohlcv.csv.gz": "43dd29504a19dad6c01e53ce32560f74ad262deea7500518ce848ddd24cb9a5b",
+        "dnse.csv.gz": "aa657fb8f443fd48d79e7537e338d661467bf3b624451bf85b6298bd0109834f",
+        "audit.json": "b127ee40d4ab82a3fa14bb7a53ee85959d97a3f880ae7ba9bdd56cb2c4a2b5de",
+        "quarantine.json.gz": "8563f87f52de7adb0800272d154839c57788b55911ee850b0cff642d2d2ad677"
+      }
+    },
+    "TCX": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:05.251362+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/TCX.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=TCX&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 258,
+      "first": "2025-10-21",
+      "last": "2026-11-03",
+      "dnse_rows": 266,
+      "dnse_first": "2025-10-21",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 0,
+      "sha256": {
+        "nmquan.json.gz": "a904465cf7724d758fb412eabb6c052b4e17a75183036208cedb39270f13630c",
+        "dnse.json.gz": "29f324e949420240af0ecee87ec89d545f959d5862e9b2bb345996c1db218c02",
+        "ohlcv.csv.gz": "a131b890cffb5f6b483b055e3e0089fffa2e10b8c8d1196c61c7d900a982dd75",
+        "dnse.csv.gz": "6ba78fe9bb36d272da2cb7eda08698103033a28bd9ca6c8a3e0c83d7770ce9a4",
+        "audit.json": "b43a73714f2b306fddd1f85adc349245018e92e42d1a26c16ee650458c7c5d79",
+        "quarantine.json.gz": "fcba7b55aa357cd76318591e50b2709f8baca42efb9f03b82f89d85fdb7456ab"
+      }
+    },
+    "TPB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:09.317787+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/TPB.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=TPB&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2133,
+      "first": "2018-04-19",
+      "last": "2026-11-03",
+      "dnse_rows": 2137,
+      "dnse_first": "2018-04-19",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 15,
+      "sha256": {
+        "nmquan.json.gz": "5fe655a1fc68fe3a0f24a57bded47717a602772bb3111ab5fd4e1d281e4a600a",
+        "dnse.json.gz": "f2099d977ef1d8592c53f20e058ffb3ab3a6865a50fa779813205af1793d5512",
+        "ohlcv.csv.gz": "a6de38ef5a011e339805ae2d53d7a582be9add948d0aaa6b74dcb957924e5603",
+        "dnse.csv.gz": "648fb66efd41cb6c8d1f41ccb6b718626db094569858196a14868aa9968cbea2",
+        "audit.json": "301960dad540bb92ed85a680e669e769afb09ddbea9a493f34228fe436dfb723",
+        "quarantine.json.gz": "ddd9a240687fdaad5ad0d968ec23897f071544681a134eb3938cd83c3e035f01"
+      }
+    },
+    "VCB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:12.156071+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VCB.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VCB&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4329,
+      "first": "2009-06-30",
+      "last": "2026-11-03",
+      "dnse_rows": 3654,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 22,
+      "sha256": {
+        "nmquan.json.gz": "273222d005fc19fb6b4d572bb90206051f724d971765a862e9ffb56a2c9d6e63",
+        "dnse.json.gz": "a046d17aa9732bc1cc9ebc822ebc8f9667d22fd76f7d032b7b3be8ba4e635869",
+        "ohlcv.csv.gz": "3201b4e1c4946d52f187a045423222969ac474410cdacdac85a07c3543c27f91",
+        "dnse.csv.gz": "245164a6bb3d6e0e0ee200d782a94b134817242f8fb515e88fb816ecf41a48a4",
+        "audit.json": "266269a39da75724120469af7f7ed09992fb10ad1ebaf32c312d5447c7eef34a",
+        "quarantine.json.gz": "a88941e1776d8e3239928ceaaf2a779068d4dcde4e2aad3d8f4709797e1c5957"
+      }
+    },
+    "VCG": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:15.656570+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VCG.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VCG&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4529,
+      "first": "2008-09-05",
+      "last": "2026-11-03",
+      "dnse_rows": 3425,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 29,
+      "sha256": {
+        "nmquan.json.gz": "b9c51adac75cfc6d56d282ce6d5fef99ac3ee6d34b36ecc0df484f26bc55f95d",
+        "dnse.json.gz": "6e5f260c4a10e4f48bfe12e427364d7166558d913ab2e69049cb46f6dd2963ba",
+        "ohlcv.csv.gz": "b5454a80aaa9c2c26f9cab1c6781409968d0def46c38c01a613e3469de83102e",
+        "dnse.csv.gz": "1b332fa93964062b55a26937c35f179372b6eb552b55c408704282db1ce3e913",
+        "audit.json": "a0f3b42ba3b9f8ead6afba5a03fd6fbf4d664271ba95811d1fcfdd35f9e9c0a3",
+        "quarantine.json.gz": "6722f2cc4bad9e93eec2105dbfee82a633e65d990a0132aab290d155abca7137"
+      }
+    },
+    "VCI": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:17.837601+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VCI.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VCI&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2328,
+      "first": "2017-07-07",
+      "last": "2026-11-03",
+      "dnse_rows": 2333,
+      "dnse_first": "2017-07-07",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 25,
+      "sha256": {
+        "nmquan.json.gz": "0382b47055ca5941485199a8802e5239f7387f7b684d6ac88a94535b050c69fa",
+        "dnse.json.gz": "f76c966e9a22067c783e8d892f99a2eca95a1786d3661dc6a8bc7a72dbb23fa7",
+        "ohlcv.csv.gz": "af989fd518dc0669ff45e4ea17deb0d1217365a330b9e58f72c2dec7978d5792",
+        "dnse.csv.gz": "30df5b5e860c0d9f5513877ba517781c8ea1a0a2308f489883eadfee6dffc4fc",
+        "audit.json": "22b63af6ab5ab8eb348f8f7ad5ae63c47f6c73469b3003066c5a533eb6dd7cb2",
+        "quarantine.json.gz": "52b921285c30f5683433227b49a068047d547b2c8fb7684cc4757408512cec65"
+      }
+    },
+    "VCK": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:20.850540+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VCK.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VCK&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 218,
+      "first": "2025-12-16",
+      "last": "2026-11-03",
+      "dnse_rows": 226,
+      "dnse_first": "2025-12-16",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 0,
+      "sha256": {
+        "nmquan.json.gz": "3ae7bf98124b32b7c87927a3a18997b5512963e936668030e8ac5208ac772e6f",
+        "dnse.json.gz": "01243be7812e719a55da8ab25d775f3e3efe5a6c8847369ff4666ed4ddf09bb6",
+        "ohlcv.csv.gz": "ee964d7ac96a88e111d84345ae87d72b19f579e3fc44a874d095b59c2935e314",
+        "dnse.csv.gz": "c05a803431974bd066b9dd9211315b70ce40c96639162aca7034a676b84f2dd4",
+        "audit.json": "3a2fe6f2d388600dbffc5ac0a100a0a5afd07b035cfd6338fbd100783a657966",
+        "quarantine.json.gz": "fcba7b55aa357cd76318591e50b2709f8baca42efb9f03b82f89d85fdb7456ab"
+      }
+    },
+    "VGC": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:23.760137+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VGC.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VGC&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2751,
+      "first": "2015-10-15",
+      "last": "2026-11-03",
+      "dnse_rows": 2754,
+      "dnse_first": "2015-10-15",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 26,
+      "sha256": {
+        "nmquan.json.gz": "e109cf8b5b2dd709a1aeab3318710bf9f090f2c0f7acc00442123349f80a62eb",
+        "dnse.json.gz": "3d8373d661aa1f80a2bf0cf194d96f0e162f775180aefe1b1cccf9b38af9db03",
+        "ohlcv.csv.gz": "954f3df89bd8c858f606afee9f1d3141549ca10e328813cbc15e6daf7a5fd10a",
+        "dnse.csv.gz": "649631506dda82f5335c7ea0b6fd5c3a4197ad90ac8df2d9e3d9894851ef14be",
+        "audit.json": "62df4dd687627653d3c61cf55ebb5cab44bce9454e8c865eaaa0171deeb4be57",
+        "quarantine.json.gz": "729192d326c69943ec100298e7ac64a4ab77035274bbd1f654675dd909628200"
+      }
+    },
+    "VHC": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:26.985480+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VHC.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VHC&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4697,
+      "first": "2007-12-24",
+      "last": "2026-11-03",
+      "dnse_rows": 3653,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 31,
+      "sha256": {
+        "nmquan.json.gz": "a350d02c03e4cc02adcee811d347a2d3b34f2cd17247afd2f2cdefc462d18781",
+        "dnse.json.gz": "fd071421b9ead3607172cdcf05e872d3f4465d5ac7a3a8d27200242e47dec1fc",
+        "ohlcv.csv.gz": "903b00dec6cd8633a648e56acb7d9083c093187f1fe16359f01b94898c093558",
+        "dnse.csv.gz": "986ed3c9f5f6e6126b4e2c519ef17582f16c1baa0f979e05904d1d142e48cfcf",
+        "audit.json": "9ab08fcf240ac135b168dbd73214e0c65431157ebc93dd5d8cd06bd101d08603",
+        "quarantine.json.gz": "e070a3cb405b7422260e905cf59df1c7024423a0ec19924d0d834e47166c191c"
+      }
+    },
+    "VHM": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:29.660575+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VHM.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VHM&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2116,
+      "first": "2018-05-17",
+      "last": "2026-11-03",
+      "dnse_rows": 2121,
+      "dnse_first": "2018-05-17",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 24,
+      "sha256": {
+        "nmquan.json.gz": "13573ec25d4ec7345842f677fa694c7f9084141dfb78336e59fb7773055ab93d",
+        "dnse.json.gz": "1c887dbd4457c3f4783f43abc9d12a022e34d6cd187f9566d590c4cb7beb92b7",
+        "ohlcv.csv.gz": "deb5444d75d5401c5406fc703949dd890f981d110dd28c32be3f787b76daddc7",
+        "dnse.csv.gz": "f871acd1898cd9918ad97f6682263f89fc89defa2c635923e3f665a22adfd443",
+        "audit.json": "c725b55ebe892d7991482462565da3a24a65e69c4d4916bd31285d1b088ea75d",
+        "quarantine.json.gz": "e38167838602dfe2dd0cbae0b5ff0dee5ea5a5f04f5a6dce5f528219dd860347"
+      }
+    },
+    "VIB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:32.833963+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VIB.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VIB&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2444,
+      "first": "2017-01-09",
+      "last": "2026-11-03",
+      "dnse_rows": 2449,
+      "dnse_first": "2017-01-09",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 137,
+      "sha256": {
+        "nmquan.json.gz": "6d4ac1443958ef79ac998de4154fbad525b8966bf4fe244df6476b81f43c98a6",
+        "dnse.json.gz": "8d1bf5793e8d6c69777e55134699c44ce4c34109d183b3afa40e58b484d21c35",
+        "ohlcv.csv.gz": "d55686b2a67005f4a0e0b98a4bb0be9b1ea186a6d382b7cca668ce8ddc9ea6db",
+        "dnse.csv.gz": "f983664bda9826667b9734441d3a857f53f035be0dd0c00d266b257525d26e63",
+        "audit.json": "d0277662ca753c946d416f7fa2b5b897ac6234afb97e9d5c24f65fc6be6a3a19",
+        "quarantine.json.gz": "6da65cfc453e22edc74991ddcd63c858bfeced314857e8d3003cfb5e1a619971"
+      }
+    },
+    "VIC": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:36.466068+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VIC.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VIC&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4766,
+      "first": "2007-09-19",
+      "last": "2026-11-03",
+      "dnse_rows": 3654,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 24,
+      "sha256": {
+        "nmquan.json.gz": "2340c3969ff13786ea26d6ba6c4b3aa6a6a7c23d9d1c09d86aaf8e6d26b32a4c",
+        "dnse.json.gz": "550a10b3545232e7f297bf48d5cb32fcafc7aae020863b587c53c78f3f4433c7",
+        "ohlcv.csv.gz": "21a8f441eff7e9640da778b340c11d91402b68c3252771ca8af8e673659d4eab",
+        "dnse.csv.gz": "d74245d4a457a252ab46b3e0c66108022315011476a30c6c9e8dbcb04d074ec8",
+        "audit.json": "a768fb968a8f92876bf2b56b3cdc329670187e3aa99e4c0a60af731772344303",
+        "quarantine.json.gz": "a50188e4b684d21c7e56a6ee4227d451938ada60ea7899558c90399e8257eb4e"
+      }
+    },
+    "VIX": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:39.766633+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VIX.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VIX&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4195,
+      "first": "2009-12-29",
+      "last": "2026-11-03",
+      "dnse_rows": 3362,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 597,
+      "sha256": {
+        "nmquan.json.gz": "7a16b796a9d93b47521482994819c58c5d0df2431af3239b387c08673021fe98",
+        "dnse.json.gz": "c3387d61b44eefb1bd119b330168c41d5aca6971a8e9298e61a73e716f6cbda1",
+        "ohlcv.csv.gz": "562a22a56fd60bb992ff3c2a09915d99c58afb48f2791b667ed18182241243c8",
+        "dnse.csv.gz": "1aec439cfd80ae207b42ee1ec5e46cae2c8d124ae17f6203425acb85f9608d16",
+        "audit.json": "a54e7bcd5a9fbdf5df1e93add46710a5af09638c7f9a1072da3ce04bb9b13de6",
+        "quarantine.json.gz": "25d16cc1ecb0e5f69ec96f575a321710369b3f29df7a94ca2ee9ad2830263fd7"
+      }
+    },
+    "VJC": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:42.737669+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VJC.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VJC&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2418,
+      "first": "2017-02-28",
+      "last": "2026-11-03",
+      "dnse_rows": 2423,
+      "dnse_first": "2017-02-28",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 23,
+      "sha256": {
+        "nmquan.json.gz": "f35497899511c6c694e5da252888415b23b38a970ebe0f0b8a2f7da93f3bad7e",
+        "dnse.json.gz": "5e72260c0603d797c20dd4578b4597437480529a8fc12491fe1126fc918bf1bb",
+        "ohlcv.csv.gz": "e09f682a09003765ceadc2741d074348730b65fa739163bc0c5f3b546c2ba911",
+        "dnse.csv.gz": "3089419987bf4af45aaf2e394deee0fd3f790fd1c5ae5fa71217ddf95f91b905",
+        "audit.json": "d2f0c75c75be8a029fd1de4344ee58b3e16a2702ded9f26c34dbec6928c1ff96",
+        "quarantine.json.gz": "49ea7d067f099dc78ff225db165ff805c05e0ea6dd871383f48f2941557b0224"
+      }
+    },
+    "VND": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:46.005161+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VND.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VND&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4137,
+      "first": "2010-03-30",
+      "last": "2026-11-03",
+      "dnse_rows": 3643,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 441,
+      "sha256": {
+        "nmquan.json.gz": "5c9ed64cd3fbfad1b582ae04e86d40eb5749a9657c317ec4fd37c77a74cc0d4e",
+        "dnse.json.gz": "c177032ed545748791e54a54ee8c77a271c4ec23bc363f7c3cc2ebe68375bbe2",
+        "ohlcv.csv.gz": "4d3f2702e7d37735a1ac239fdf6f553bcbeab0cf2a32f6607d1d2b8a82522159",
+        "dnse.csv.gz": "b83ec74c45f0e652211be84df37ebbb144e92c263609c56801319b130a6bcf13",
+        "audit.json": "48ceb425d70c43f5a4ec8753a62eb73fc40d6dd554109bd62631c2e4b530fac5",
+        "quarantine.json.gz": "2478954ddc63b8051ac3e331efc6997baa4349b69e94fda811c0f839f479fea3"
+      }
+    },
+    "VNM": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:49.949845+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VNM.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VNM&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 5180,
+      "first": "2006-01-19",
+      "last": "2026-11-03",
+      "dnse_rows": 3654,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 15,
+      "sha256": {
+        "nmquan.json.gz": "072f3c0769d11f55512d636565485a9f1a02af7bb827c47caba6b88e981b4a44",
+        "dnse.json.gz": "f43e45411e1e0f89d837a5a25432b25afa2d58760974de59053464ddadc0da7c",
+        "ohlcv.csv.gz": "90a70edcfa54e6489b66b2bb6dfeda1b3c172048cce8d35776332f170bf5aa78",
+        "dnse.csv.gz": "0d38e2ecbbf517469e84b4a40865b46ba359298fb6e6cbe08d2f9a770ffe68eb",
+        "audit.json": "ff1abb5e246224d7a7309a441f935e86fe5217885964bb3aa32a5885541859f5",
+        "quarantine.json.gz": "c95a8e941d94edb6ccbc227ea3b53260ca5ddef80221035bb03581226a0d1769"
+      }
+    },
+    "VPB": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:51.723589+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VPB.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VPB&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2299,
+      "first": "2017-08-17",
+      "last": "2026-11-03",
+      "dnse_rows": 2306,
+      "dnse_first": "2017-08-17",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 16,
+      "sha256": {
+        "nmquan.json.gz": "8099de89c3cd0fe9f023ee5632b76c4338548e1454a072d34d4ce4201e3c6892",
+        "dnse.json.gz": "1500da2dfda9eda6acaa071a613a68180afd8c7daf49f9b65f03193e7c4d6523",
+        "ohlcv.csv.gz": "a16be671bb67fb70bc4754c8ff3c1b2e6154fc3b29f91758f367d71177e0c72d",
+        "dnse.csv.gz": "bc8ea29cc880355e744427fcc5ea19e640258c777928083f6a314912d4225b75",
+        "audit.json": "ad866f8242aa2ec746eb68cbe09d1ae0a8c12cdf227241df58aed104ecef85a0",
+        "quarantine.json.gz": "44ce870c657dd71ee46f2ea341b1a3c46a801911afa667a6e9d48edbfc354b89"
+      }
+    },
+    "VPI": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:55.622542+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VPI.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VPI&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2222,
+      "first": "2017-11-28",
+      "last": "2026-11-03",
+      "dnse_rows": 2228,
+      "dnse_first": "2017-11-28",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 11,
+      "sha256": {
+        "nmquan.json.gz": "50ece6c323faff04005c7b95fbd94b7e101ed42c15a201b2d1e4cf68529a94a0",
+        "dnse.json.gz": "930d57656b2ab3c0c2b4bdd2bb6baba99cada67f718428405bae7c1ddd24ca3d",
+        "ohlcv.csv.gz": "8c6fbb23dc117f51cafdd10269521c63194d7c9ae3eada2a64df6287a902d59a",
+        "dnse.csv.gz": "4e8fa7f9907496f6cb394c514633f3fb935c24a00922f747a91e57d54d7c5b13",
+        "audit.json": "200a587b44668beb9ae2eecb43899f5ea7c540648d9ebfff58c0ef460f0e1d44",
+        "quarantine.json.gz": "1b013e705616d19445fedfc7698744881102ffe5bc81a95b38d1503c91019fd0"
+      }
+    },
+    "VPL": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:49:56.986546+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VPL.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VPL&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 371,
+      "first": "2025-05-13",
+      "last": "2026-11-03",
+      "dnse_rows": 379,
+      "dnse_first": "2025-05-13",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 0,
+      "sha256": {
+        "nmquan.json.gz": "8a0dbefa9f54d5fe42775c476caa81228a68d92f0777f6efb332fbe660bc8dc0",
+        "dnse.json.gz": "06575a4aba4abec9803e1da75b640ee82dd0e8f0e6d0cad028858ff2bcd8c437",
+        "ohlcv.csv.gz": "2d3eb7dcd0215f70afac4b033190974db91481ea464070fb12685a77113ce2a9",
+        "dnse.csv.gz": "ea173bfb08cec863214927cc44ef2bbab4efe080cf98dded20880439f59adf97",
+        "audit.json": "d8ca800e6cde3cdac0c9e309d35f111126fc67dc7904eedb86be7e8c13dd2a05",
+        "quarantine.json.gz": "fcba7b55aa357cd76318591e50b2709f8baca42efb9f03b82f89d85fdb7456ab"
+      }
+    },
+    "VPX": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:50:00.786868+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VPX.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VPX&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 221,
+      "first": "2025-12-11",
+      "last": "2026-11-03",
+      "dnse_rows": 229,
+      "dnse_first": "2025-12-11",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 0,
+      "sha256": {
+        "nmquan.json.gz": "fd616e3d30f274540340eafc6ce2f20750d973db47cceae2e2a23fb70433d119",
+        "dnse.json.gz": "405da4dc48aa0ea3bff7a02ea21af72b69c9a9c9c07b2bf64be43daea959723d",
+        "ohlcv.csv.gz": "5ce216cec6e82f5cb4fdad1740c4c82af5b78a6a1991daa377e0ae7a63bef015",
+        "dnse.csv.gz": "53f356c753a98454d252e3d5cc0959abeb0bcccb838b091ae6f9af200483169f",
+        "audit.json": "8fe7a4d0c33771d5f60432f7d047bd3c0756af24423d279f910659e344634e3e",
+        "quarantine.json.gz": "fcba7b55aa357cd76318591e50b2709f8baca42efb9f03b82f89d85fdb7456ab"
+      }
+    },
+    "VRE": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:50:02.919963+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VRE.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VRE&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 2243,
+      "first": "2017-11-06",
+      "last": "2026-11-03",
+      "dnse_rows": 2247,
+      "dnse_first": "2017-11-06",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 19,
+      "sha256": {
+        "nmquan.json.gz": "b4c4c7b819caa44db9dd31f6658fa29bd34c60ddf9868847361b513db3258c2c",
+        "dnse.json.gz": "dc18bd7a67b5042168ed68fe9630486a05f3e116646ed2b12ab423447efba914",
+        "ohlcv.csv.gz": "e6db113106c5f78eb53d10543581c6a55f3cf6b802f2cc0ee8f574f5cbb3fcb9",
+        "dnse.csv.gz": "414ec0907642c2ca58a88911ac966d89de3ad8475a4b9de24701b1a2b419473f",
+        "audit.json": "9a6c3fb8d7b6438db2da41cd32c2b17004937541670a31c0fc940238d703a556",
+        "quarantine.json.gz": "1ab22610d0c1604f744e3b9b69caab05d6027da54c7a48112255706314e9a0ac"
+      }
+    },
+    "VSC": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:50:07.233122+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VSC.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VSC&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 4688,
+      "first": "2008-01-09",
+      "last": "2026-11-03",
+      "dnse_rows": 3655,
+      "dnse_first": "2012-03-20",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 64,
+      "sha256": {
+        "nmquan.json.gz": "aa6871e6dad58a612134717a7cabc679f90ddf1a3d93f8312517c98815488240",
+        "dnse.json.gz": "24da7ad8d733ca059edf3a6eb03a8dc8e2d81ff7131c67ab9507ff0370672395",
+        "ohlcv.csv.gz": "6a9c0caf8636733dbbfa28e5694f638955e985aff34f7497cfb2bcd842c86028",
+        "dnse.csv.gz": "a48407e0ddfb47b0a0c962bcff5a2de9e7e546111fd2511a3f1664c5eceaa20f",
+        "audit.json": "cf3431a6c969852de8e3553d66970cba4f9ce64bf231f763136ca60a7d6c97f7",
+        "quarantine.json.gz": "91d34f126d15dcbe82ee3e74f596ae2d4783a239ddce5fe68bf234fcfe7e4d49"
+      }
+    },
+    "VTP": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:50:09.018000+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VTP.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock?symbol=VTP&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "VND",
+      "adjustments": "UNVERIFIED",
+      "rows": 1974,
+      "first": "2018-11-23",
+      "last": "2026-11-03",
+      "dnse_rows": 1973,
+      "dnse_first": "2018-11-23",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 23,
+      "sha256": {
+        "nmquan.json.gz": "b1b1c9db4eeb707c6e69e6b686ba5ee842bce6b08fb9fe71270cc3ec4809e343",
+        "dnse.json.gz": "c404fa643100bf3cf1dea9638ec8a78adf4622d72c8e233d6b23feca3d940614",
+        "ohlcv.csv.gz": "f9d13e667534ec898c2c64ae146a880e0a89017dd234553bd694c06192667403",
+        "dnse.csv.gz": "48f01016ae23b935dbbca0afdff7221b3e5c147b7a92d179825b9a901584250b",
+        "audit.json": "90036ea7e166a808a9b268577dc7f644330bc6ffd8069fa18477d0d8a52a46a8",
+        "quarantine.json.gz": "a163a6b31e60c76b5e3bc2d27dc5409c3eb79bb9c4e666ba0307940ffe85caa2"
+      }
+    },
+    "VNINDEX": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:50:13.655138+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VNINDEX.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/index?symbol=VNINDEX&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "index points",
+      "adjustments": "UNVERIFIED",
+      "rows": 5191,
+      "first": "2006-01-03",
+      "last": "2026-11-03",
+      "dnse_rows": 5143,
+      "dnse_first": "2006-01-03",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 19,
+      "sha256": {
+        "nmquan.json.gz": "0b42778890708e47e31716d54b214ba492a961046277b5d084b446e3206411dd",
+        "dnse.json.gz": "e5c0c6288024cdc900a90f9fd30c0e3ffa7a7d80d08c232f67759ab81edffaea",
+        "ohlcv.csv.gz": "ed216377fe4d6fe24f75a5404e89b558dac8a3769176fd9bed7408534e335211",
+        "dnse.csv.gz": "560ffaa0264cc08584bb2515d0de3066f29ee032878973fcb243c98accb3903d",
+        "audit.json": "204541db3bbb7372417ae110c2dd1c947df6ead606447ea057a4c4fe39c8fcbc",
+        "quarantine.json.gz": "13b2b5189f74f92ae906578c85b8325bda77c67701717a6307d6e8d779e3d174"
+      }
+    },
+    "VN30": {
+      "requested_start": "2006-01-01",
+      "requested_end": "2026-11-14",
+      "fetched_at": "2026-11-14T13:50:14.659131+00:00",
+      "primary_url": "https://nmquan.vn/data/api/nen/VN30.json",
+      "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+      "secondary_url": "https://services.entrade.com.vn/chart-api/v2/ohlcs/index?symbol=VN30&resolution=1D&from=1136048400&to=1794675599",
+      "price_unit": "index points",
+      "adjustments": "UNVERIFIED",
+      "rows": 3679,
+      "first": "2012-02-06",
+      "last": "2026-11-03",
+      "dnse_rows": 1596,
+      "dnse_first": "2020-05-11",
+      "dnse_last": "2026-11-13",
+      "cross_source_conflicts": 24,
+      "sha256": {
+        "nmquan.json.gz": "5f0cbf627ac7a0b0331edd3361acf58f353b5ef627e9d1e58b79da23f7db105e",
+        "dnse.json.gz": "73e37efc25bb8c82c2da3996b7a302ae81bf9220912af6f97c1a45462e31a0fa",
+        "ohlcv.csv.gz": "c26f2cc2913bb659f25acdfb3b18d86be0654e63079477f5d21ba289e16999fc",
+        "dnse.csv.gz": "e48beb60d4d55a0e9ee63dcc742d74c5e1d6903388d5fbea6bfe473a0ac4125a",
+        "audit.json": "19079989deeb720a6ba833acaf811936f593aaa53b1c386c4d625508e27afce5",
+        "quarantine.json.gz": "fcba7b55aa357cd76318591e50b2709f8baca42efb9f03b82f89d85fdb7456ab"
+      }
+    }
+  },
+  "errors": {},
+  "updated_at": "2026-11-14T13:50:14.692073+00:00",
+  "limitations": [
+    "Current members only, not point-in-time constituents",
+    "Survivorship bias; not certified production training data",
+    "Primary adjustment methodology unverified",
+    "DNSE coverage may be truncated; no stitching or filling missing bars",
+    "Current archive is updated in place; freeze/copy and hash the manifest for reproducible training"
+  ],
+  "last_market_import": {
+    "at": "2026-11-14T13:50:14.692073+00:00",
+    "provider": "DNSE only",
+    "result": "BEGIN\nCREATE TABLE\nCOPY 77590\nINSERT 0 0\nINSERT 0 0\nINSERT 0 0\nCOMMIT"
+  }
+}

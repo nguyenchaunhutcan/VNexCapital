@@ -1,0 +1,49 @@
+{
+  "primary": {
+    "raw_rows": 3073,
+    "valid_rows": 3073,
+    "first": "2014-07-14",
+    "last": "2026-11-03",
+    "exact_duplicates": 0,
+    "conflicting_dates": [],
+    "quarantined": 0,
+    "zero_volume_rows": 0,
+    "jump_dates": []
+  },
+  "primary_error": "HTTPError: HTTP Error 403: Forbidden",
+  "primary_cached": true,
+  "secondary": {
+    "raw_rows": 3082,
+    "valid_rows": 3078,
+    "first": "2014-07-14",
+    "last": "2026-11-13",
+    "exact_duplicates": 0,
+    "conflicting_dates": [
+      "2022-12-27"
+    ],
+    "quarantined": 4,
+    "zero_volume_rows": 0,
+    "jump_dates": []
+  },
+  "crosscheck": {
+    "comparable_return_days": 3066,
+    "return_conflict_dates": [
+      "2023-03-23",
+      "2023-03-29",
+      "2023-03-30",
+      "2023-04-06",
+      "2023-04-07",
+      "2023-04-14",
+      "2023-04-17",
+      "2023-04-19",
+      "2023-04-21",
+      "2023-04-24",
+      "2023-04-27",
+      "2023-04-28",
+      "2023-05-04",
+      "2023-05-19",
+      "2023-05-23"
+    ],
+    "tolerance": 0.005
+  }
+}

@@ -1,0 +1,16 @@
+[Unit]
+Description=Refresh real OHLCV candles for supported ETFs
+After=docker.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=caotuonghungfb
+SupplementaryGroups=docker
+WorkingDirectory=/home/caotuonghungfb/CT250H_NienLuanChuyenNganh
+ExecStart=/usr/bin/python3 ml/sync_etf_candles.py --container equifolio-postgres --database equifolio
+Environment=PYTHONUNBUFFERED=1
+Nice=10
+CPUQuota=25%
+MemoryMax=192M
+TimeoutStartSec=5min
